@@ -98,8 +98,8 @@ export default async function BlogPostPage({
       {/* Background glow */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[450px] bg-[radial-gradient(ellipse,rgba(1,163,246,0.1)_0%,transparent_65%)] pointer-events-none" />
 
-      <div className="relative z-10 mx-auto max-w-[1200px] px-[5%] pt-[calc(var(--navbar-offset)+2.5rem)] pb-16">
-        <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_240px] gap-10 lg:gap-14 items-start">
+      <div className="relative z-10 mx-auto max-w-[1200px] px-[5%] pt-[calc(var(--navbar-offset)+1.5rem)] pb-10">
+        <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_240px] gap-10 lg:gap-8 items-start">
           <article className="min-w-0">
             {/* Breadcrumb */}
             <nav className="flex items-center flex-wrap gap-1.5 text-[12px] text-muted/70 mb-8">
@@ -251,7 +251,7 @@ export default async function BlogPostPage({
 
       {/* Related posts */}
       {related.length > 0 && (
-        <section className="relative z-10 mx-auto max-w-[1140px] px-[5%] pb-24">
+        <section className="relative z-10 mx-auto max-w-[1140px] px-[5%] pb-12">
           <div className="flex items-center gap-3 mb-8">
             <span className="w-8 h-px bg-[#01A3F6]" />
             <h2 className="font-[var(--font-bebas)] text-3xl text-white tracking-[1px]">
@@ -267,8 +267,8 @@ export default async function BlogPostPage({
       )}
 
       {/* CTA banner */}
-      <section className="relative z-10 mx-auto max-w-[1140px] px-[5%] pb-28">
-        <div className="relative overflow-hidden rounded-3xl border border-[#01A3F6]/25 p-8 md:p-12 text-center min-h-[220px] flex items-center justify-center">
+      <section className="relative z-10 mx-auto max-w-[1140px] px-[5%] pb-12">
+        <div className="relative overflow-hidden rounded-3xl border border-[#01A3F6]/25 p-8 md:p-8 text-center min-h-[220px] flex items-center justify-center">
           <Image
             src="/casino.png"
             alt=""

@@ -1,18 +1,19 @@
 "use client";
 import clsx from "clsx";
-import { FaAndroid, FaApple } from "react-icons/fa";
+import { FaAndroid, FaApple, FaBolt, FaBell, FaFingerprint, FaDice, FaPlane } from "react-icons/fa";
+import { GiCricketBat } from "react-icons/gi";
 import { IosDownloadButton } from "./IosInstallPrompt";
 
 const appFeatures = [
-  { icon: "⚡", title: "Fast Loading Speed", desc: "Optimized for smooth performance on all Android and iOS devices." },
-  { icon: "🔔", title: "Real-Time Notifications", desc: "Live score alerts, bet updates and bonus offers delivered instantly." },
-  { icon: "🔒", title: "Biometric Login", desc: "Secure access with fingerprint and face ID for quick entry." },
+  { Icon: FaBolt, title: "Fast Loading Speed", desc: "Optimized for smooth performance on all Android and iOS devices." },
+  { Icon: FaBell, title: "Real-Time Notifications", desc: "Live score alerts, bet updates and bonus offers delivered instantly." },
+  { Icon: FaFingerprint, title: "Biometric Login", desc: "Secure access with fingerprint and face ID for quick entry." },
 ];
 
 export default function MobileApp() {
   return (
-    <section id="app" className={clsx('py-[50px]', 'px-[5%]', 'bg-bg', 'overflow-hidden')}>
-      <div className={clsx('grid', 'grid-cols-1', 'lg:grid-cols-2', 'gap-20', 'items-center')}>
+    <section id="app" className={clsx('py-10', 'px-[5%]', 'bg-bg', 'overflow-hidden')}>
+      <div className={clsx('grid', 'grid-cols-1', 'lg:grid-cols-2', 'gap-10', 'items-center')}>
         {/* Left: Text */}
         <div className="reveal">
           <div className="section-tag">Mobile App</div>
@@ -23,8 +24,8 @@ export default function MobileApp() {
           <div className={clsx('flex', 'flex-col', 'gap-6', 'mt-10')}>
             {appFeatures.map((f) => (
               <div key={f.title} className={clsx('flex', 'gap-4', 'items-start')}>
-                <div className={clsx('w-11', 'h-11', 'rounded-[10px]', 'bg-card', 'border', 'border-border', 'flex', 'items-center', 'justify-center', 'text-[20px]', 'shrink-0')}>
-                  {f.icon}
+                <div className={clsx('ui-icon-tile', 'w-11', 'h-11')}>
+                  <f.Icon className="h-5 w-5" aria-hidden />
                 </div>
                 <div>
                   <div className={clsx('font-[var(--font-syne)]', 'font-semibold', 'text-[15px]', 'text-white', 'mb-1')}>{f.title}</div>
@@ -84,12 +85,12 @@ export default function MobileApp() {
                 <div className={clsx('text-[10px]', 'text-muted', 'uppercase', 'tracking-[1px]', 'mb-2')}>Quick Play</div>
                 <div className={clsx('grid', 'grid-cols-3', 'gap-2', 'mb-4')}>
                   {[
-                    { emoji: "🎲", label: "Roulette" },
-                    { emoji: "🏏", label: "Cricket" },
-                    { emoji: "✈️", label: "Aviator" },
+                    { Icon: FaDice, label: "Roulette" },
+                    { Icon: GiCricketBat, label: "Cricket" },
+                    { Icon: FaPlane, label: "Aviator" },
                   ].map((g) => (
-                    <div key={g.label} className={clsx('rounded-[10px]', 'aspect-square', 'flex', 'flex-col', 'items-center', 'justify-center', 'text-[20px]', 'border', 'border-border', 'bg-card', 'cursor-pointer', 'hover:border-[rgba(0,120,229,0.3)]', 'transition-all')}>
-                      {g.emoji}
+                    <div key={g.label} className={clsx('ui-card', 'aspect-square', 'flex', 'flex-col', 'items-center', 'justify-center', 'cursor-pointer')}>
+                      <g.Icon className="h-5 w-5 text-[#01A3F6]" aria-hidden />
                       <div className={clsx('text-[8px]', 'text-muted', 'uppercase', 'tracking-[0.5px]', 'mt-1')}>{g.label}</div>
                     </div>
                   ))}

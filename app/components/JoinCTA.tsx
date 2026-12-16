@@ -2,7 +2,7 @@
 
 export default function JoinCTA() {
   return (
-    <section className="py-[50px] px-[5%] bg-bg text-left sm:text-center relative overflow-hidden">
+    <section className="py-10 px-[5%] bg-bg text-left sm:text-center relative overflow-hidden">
       {/* Glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-[radial-gradient(ellipse,rgba(0,120,229,0.07)_0%,transparent_70%)] pointer-events-none" />
 

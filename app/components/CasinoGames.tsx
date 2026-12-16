@@ -168,7 +168,7 @@ export default function CasinoGames() {
   };
 
   return (
-    <section ref={containerRef} id="games" className={clsx('py-[50px]', 'px-[5%]', 'bg-bg2', 'relative', 'overflow-hidden')}>
+    <section ref={containerRef} id="games" className={clsx('py-10', 'px-[5%]', 'bg-bg2', 'relative', 'overflow-hidden')}>
       {/* Decorative Scroll-Linked Aviator Plane */}
       <div 
         className={clsx(
@@ -223,7 +223,7 @@ export default function CasinoGames() {
       </div>
 
       {/* Header */}
-      <div className={clsx('flex', 'justify-between', 'items-end', 'mb-[60px]', 'gap-6', 'flex-wrap', 'reveal-header')}>
+      <div className={clsx('flex', 'justify-between', 'items-end', 'mb-8', 'gap-6', 'flex-wrap', 'reveal-header')}>
         <div>
           <div className="section-tag">Casino Games</div>
           <h2 className="section-title">Best Casino Games Online <span className="text-gold">For</span><br />Indian Players</h2>

@@ -1,22 +1,23 @@
 "use client";
 
 import clsx from "clsx";
+import { FaUser, FaShieldAlt, FaCreditCard, FaGamepad } from "react-icons/fa";
 
 const protectedItems = [
-  { icon: "👤", label: "User accounts" },
-  { icon: "🛡️", label: "Personal details" },
-  { icon: "💳", label: "Transactions" },
-  { icon: "🎮", label: "Gaming activities" },
+  { Icon: FaUser, label: "User accounts" },
+  { Icon: FaShieldAlt, label: "Personal details" },
+  { Icon: FaCreditCard, label: "Transactions" },
+  { Icon: FaGamepad, label: "Gaming activities" },
 ];
 
 export default function SafeSecure() {
   return (
-    <section className={clsx('py-[50px]', 'px-[5%]', 'bg-bg', 'relative', 'overflow-hidden')}>
+    <section className={clsx('py-10', 'px-[5%]', 'bg-bg', 'relative', 'overflow-hidden')}>
       {/* Decorative Glow */}
       <div className={clsx('absolute', 'bottom-0', 'left-[-5%]', 'w-[400px]', 'h-[400px]', 'bg-[radial-gradient(circle,rgba(0,120,229,0.05)_0%,transparent_70%)]', 'pointer-events-none')} />
 
       <div className={clsx('max-w-[1200px]', 'mx-auto')}>
-        <div className={clsx('grid', 'grid-cols-1', 'lg:grid-cols-2', 'gap-16', 'items-center')}>
+        <div className={clsx('grid', 'grid-cols-1', 'lg:grid-cols-2', 'gap-10', 'items-center')}>
           {/* Left: Content */}
           <div className="reveal">
             <div className="section-tag">Security First</div>
@@ -38,18 +39,12 @@ export default function SafeSecure() {
                 <div
                   key={item.label}
                   className={clsx(
-                    'bg-card', 'border', 'border-border', 'rounded-2xl', 'p-6',
-                    'flex', 'flex-col', 'items-center', 'text-center', 'gap-3',
-                    'hover:border-[rgba(0,120,229,0.3)]', 'transition-all', 'group'
+                    'ui-card', 'group', 'p-6',
+                    'flex', 'flex-col', 'items-center', 'text-center', 'gap-3'
                   )}
                 >
-                  <div className={clsx(
-                    'w-14', 'h-14', 'rounded-xl',
-                    'bg-[rgba(0,120,229,0.1)]', 'border', 'border-[rgba(0,120,229,0.2)]',
-                    'flex', 'items-center', 'justify-center', 'text-[24px]',
-                    'group-hover:scale-110', 'transition-transform'
-                  )}>
-                    {item.icon}
+                  <div className={clsx('ui-icon-tile', 'w-14', 'h-14')}>
+                    <item.Icon className="h-6 w-6" aria-hidden />
                   </div>
                   <span className={clsx('text-[15px]', 'text-white', 'font-semibold')}>{item.label}</span>
                 </div>

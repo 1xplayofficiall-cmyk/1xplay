@@ -151,7 +151,7 @@ export default function SupportPage() {
       </div>
 
       {/* ─────────── Hero ─────────── */}
-      <section className="relative z-10 px-[5%] pt-[110px] pb-14">
+      <section className="relative z-10 px-[5%] pt-[calc(var(--navbar-offset)+1.5rem)] pb-14">
         <div className="mx-auto max-w-[1400px]">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -173,7 +173,7 @@ export default function SupportPage() {
             />
             <div className="absolute top-[18%] right-[16%] w-52 h-52 bg-[#01A3F6]/20 rounded-full blur-[90px] pointer-events-none animate-pulse" />
 
-            <div className="relative z-10 w-full p-7 md:p-10 lg:p-12">
+            <div className="relative z-10 w-full p-7 md:p-10 lg:p-8">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-end">
                 {/* Left: copy */}
                 <div className="lg:col-span-7">
@@ -200,7 +200,7 @@ export default function SupportPage() {
                   >
                     HOW CAN WE
                     <br />
-                    <span className="bg-gradient-to-r from-[#0078E5] via-[#01A3F6] to-[#5ecfff] bg-clip-text text-transparent">
+                    <span className="text-[#01A3F6]">
                       HELP YOU?
                     </span>
                   </motion.h1>
@@ -301,13 +301,13 @@ export default function SupportPage() {
       </section>
 
       {/* ─────────── Help Topics ─────────── */}
-      <section id="topics" className="relative z-10 px-[5%] pb-16 scroll-mt-24">
+      <section id="topics" className="relative z-10 px-[5%] pb-10 scroll-mt-24">
         <div className="mx-auto max-w-[1400px]">
           <div className="mb-10 text-left sm:text-center">
             <span className="section-tag justify-center mb-4">Popular Topics</span>
             <h2 className="section-title">
               Find Answers{" "}
-              <span className="bg-gradient-to-r from-[#0078E5] to-[#01A3F6] bg-clip-text text-transparent">
+              <span className="text-[#01A3F6]">
                 Fast
               </span>
             </h2>
@@ -347,13 +347,13 @@ export default function SupportPage() {
       </section>
 
       {/* ─────────── Contact Channels ─────────── */}
-      <section id="contact" className="relative z-10 px-[5%] pb-16 scroll-mt-24">
+      <section id="contact" className="relative z-10 px-[5%] pb-10 scroll-mt-24">
         <div className="mx-auto max-w-[1400px]">
           <div className="mb-10 text-left sm:text-center">
             <span className="section-tag justify-center mb-4">Reach Us</span>
             <h2 className="section-title">
               Talk to a Real{" "}
-              <span className="bg-gradient-to-r from-[#0078E5] to-[#01A3F6] bg-clip-text text-transparent">
+              <span className="text-[#01A3F6]">
                 Agent
               </span>
             </h2>
@@ -390,8 +390,8 @@ export default function SupportPage() {
       <FaqSection faqs={supportFaqs} />
 
       {/* ─────────── CTA ─────────── */}
-      <section className="relative z-10 px-[5%] pb-28 pt-4 scroll-mt-24">
-        <div className="mx-auto max-w-5xl relative overflow-hidden rounded-3xl border border-white/10 bg-[#0a1220]/70 backdrop-blur-xl p-10 md:p-14 text-left sm:text-center">
+      <section className="relative z-10 px-[5%] pb-12 pt-4 scroll-mt-24">
+        <div className="mx-auto max-w-5xl relative overflow-hidden rounded-3xl border border-white/10 bg-[#0a1220]/70 backdrop-blur-xl p-10 md:p-8 text-left sm:text-center">
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[640px] h-[320px] bg-[radial-gradient(ellipse,rgba(1,163,246,0.10)_0%,transparent_70%)] pointer-events-none" />
           <div className="relative z-10">
             <div className="mx-auto mb-5 w-14 h-14 rounded-2xl bg-[#01A3F6]/15 border border-[#01A3F6]/25 flex items-center justify-center">

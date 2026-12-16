@@ -12,7 +12,7 @@ export default function AboutPage() {
       <ScrollReveal />
 
       {/* ===== HERO SECTION ===== */}
-      <section className={clsx('relative', 'pt-[calc(var(--navbar-offset)+4rem)]', 'pb-[100px]', 'px-[5%]', 'bg-bg', 'overflow-hidden', 'min-h-[420px]', 'md:min-h-[600px]')}>
+      <section className={clsx('relative', 'pt-[calc(var(--navbar-offset)+1.5rem)]', 'pb-12', 'px-[5%]', 'bg-bg', 'overflow-hidden', 'min-h-[420px]', 'md:min-h-[600px]')}>
       <div
     className="absolute inset-0">
       
@@ -47,7 +47,7 @@ export default function AboutPage() {
       </section>
 
       {/* ===== INTRO SECTION ===== */}
-      <section className={clsx('py-[40px]', 'px-[5%]', 'bg-bg2', 'border-t', 'border-b', 'border-border')}>
+      <section className={clsx('py-8', 'px-[5%]', 'bg-bg2', 'border-t', 'border-b', 'border-border')}>
         <div className={clsx('max-w-[1000px]', 'mx-auto', 'text-left', 'reveal')}>
           <p className={clsx('text-[16px]', 'text-muted', 'leading-[1.9]', 'font-light', 'mb-6')}>
             At 1xPlay, we focus on creating a trusted gaming environment where users from different parts of the world can enjoy online games, sports entertainment, live experiences, and rewarding opportunities anytime they want.
@@ -62,9 +62,9 @@ export default function AboutPage() {
       </section>
 
       {/* ===== MISSION SECTION ===== */}
-      <section className={clsx('py-[50px]', 'px-[5%]', 'bg-bg')}>
+      <section className={clsx('py-10', 'px-[5%]', 'bg-bg')}>
         <div className={clsx('max-w-[1200px]', 'mx-auto')}>
-          <div className={clsx('grid', 'grid-cols-1', 'lg:grid-cols-12', 'gap-16', 'items-center')}>
+          <div className={clsx('grid', 'grid-cols-1', 'lg:grid-cols-12', 'gap-10', 'items-center')}>
             {/* Left: Content */}
             <div className={clsx('lg:col-span-7', 'reveal')}>
               <div className="section-tag">Our Mission</div>
@@ -98,11 +98,11 @@ export default function AboutPage() {
       </section>
 
       {/* ===== GLOBAL & SECURITY ===== */}
-      <section className={clsx('py-[50px]', 'px-[5%]', 'bg-bg2', 'border-t', 'border-b', 'border-border')}>
+      <section className={clsx('py-10', 'px-[5%]', 'bg-bg2', 'border-t', 'border-b', 'border-border')}>
         <div className={clsx('max-w-[1200px]', 'mx-auto')}>
-          <div className={clsx('grid', 'grid-cols-1', 'lg:grid-cols-2', 'gap-12')}>
+          <div className={clsx('grid', 'grid-cols-1', 'lg:grid-cols-2', 'gap-8')}>
             {/* Global Experience */}
-            <div className={clsx('bg-card', 'border', 'border-border', 'rounded-2xl', 'p-8', 'md:p-12', 'reveal', 'relative', 'overflow-hidden', 'group')}>
+            <div className={clsx('bg-card', 'border', 'border-border', 'rounded-2xl', 'p-8', 'md:p-8', 'reveal', 'relative', 'overflow-hidden', 'group')}>
               <div className={clsx('absolute', '-bottom-10', '-right-10', 'w-[200px]', 'h-[200px]', 'bg-[radial-gradient(circle,rgba(0,120,229,0.08)_0%,transparent_70%)]', 'pointer-events-none')} />
               <div className="section-tag">Audience</div>
               <h3 className={clsx('font-[var(--font-bebas)]', 'text-[32px]', 'text-white', 'tracking-[1px]', 'mb-4')}>
@@ -117,7 +117,7 @@ export default function AboutPage() {
             </div>
 
             {/* Safe & Secure */}
-            <div className={clsx('bg-card', 'border', 'border-border', 'rounded-2xl', 'p-8', 'md:p-12', 'reveal', 'relative', 'overflow-hidden', 'group')}>
+            <div className={clsx('bg-card', 'border', 'border-border', 'rounded-2xl', 'p-8', 'md:p-8', 'reveal', 'relative', 'overflow-hidden', 'group')}>
               <div className={clsx('absolute', '-bottom-10', '-right-10', 'w-[200px]', 'h-[200px]', 'bg-[radial-gradient(circle,rgba(30,191,106,0.06)_0%,transparent_70%)]', 'pointer-events-none')} />
               <div className="section-tag">Security</div>
               <h3 className={clsx('font-[var(--font-bebas)]', 'text-[32px]', 'text-white', 'tracking-[1px]', 'mb-4')}>
@@ -135,9 +135,9 @@ export default function AboutPage() {
       </section>
 
       {/* ===== ENTERTAINMENT & REAL GAME Collages ===== */}
-      <section className={clsx('py-[50px]', 'px-[5%]', 'bg-bg')}>
+      <section className={clsx('py-10', 'px-[5%]', 'bg-bg')}>
         <div className={clsx('max-w-[1200px]', 'mx-auto')}>
-          <div className={clsx('grid', 'grid-cols-1', 'lg:grid-cols-12', 'gap-16', 'items-center')}>
+          <div className={clsx('grid', 'grid-cols-1', 'lg:grid-cols-12', 'gap-10', 'items-center')}>
             {/* Left: Casino & games preview */}
             <div className={clsx('lg:col-span-5', 'reveal', 'relative', 'rounded-2xl', 'overflow-hidden', 'border', 'border-border', 'bg-bg2', 'shadow-[0_20px_40px_rgba(0,0,0,0.5)]')}>
               <Image
@@ -175,9 +175,9 @@ export default function AboutPage() {
       </section>
 
       {/* ===== MOBILE FRIENDLY SECTION ===== */}
-      <section className={clsx('py-[50px]', 'px-[5%]', 'bg-bg2', 'overflow-hidden')}>
+      <section className={clsx('py-10', 'px-[5%]', 'bg-bg2', 'overflow-hidden')}>
         <div className={clsx('max-w-[1200px]', 'mx-auto')}>
-          <div className={clsx('grid', 'grid-cols-1', 'lg:grid-cols-12', 'gap-16', 'items-center')}>
+          <div className={clsx('grid', 'grid-cols-1', 'lg:grid-cols-12', 'gap-10', 'items-center')}>
             {/* Left: Content */}
             <div className={clsx('lg:col-span-7', 'reveal')}>
               <div className="section-tag">Responsive design</div>
@@ -212,11 +212,11 @@ export default function AboutPage() {
       </section>
 
       {/* ===== SUPPORT & GROWTH ===== */}
-      <section className={clsx('py-[50px]', 'px-[5%]', 'bg-bg')}>
+      <section className={clsx('py-10', 'px-[5%]', 'bg-bg')}>
         <div className={clsx('max-w-[1200px]', 'mx-auto')}>
-          <div className={clsx('grid', 'grid-cols-1', 'lg:grid-cols-2', 'gap-12')}>
+          <div className={clsx('grid', 'grid-cols-1', 'lg:grid-cols-2', 'gap-8')}>
             {/* Customer Support */}
-            <div className={clsx('bg-card', 'border', 'border-border', 'rounded-2xl', 'p-8', 'md:p-12', 'reveal', 'group')}>
+            <div className={clsx('bg-card', 'border', 'border-border', 'rounded-2xl', 'p-8', 'md:p-8', 'reveal', 'group')}>
               <div className="section-tag">Help Desk</div>
               <h3 className={clsx('font-[var(--font-bebas)]', 'text-[32px]', 'text-white', 'tracking-[4px]', 'mb-4')}>
                 Customer Support <span className="text-gold">That Cares</span>
@@ -230,7 +230,7 @@ export default function AboutPage() {
             </div>
 
             {/* Innovation & Growth */}
-            <div className={clsx('bg-card', 'border', 'border-border', 'rounded-2xl', 'p-8', 'md:p-12', 'reveal', 'group')}>
+            <div className={clsx('bg-card', 'border', 'border-border', 'rounded-2xl', 'p-8', 'md:p-8', 'reveal', 'group')}>
               <div className="section-tag">Vision</div>
               <h3 className={clsx('font-[var(--font-bebas)]', 'text-[32px]', 'text-white', 'tracking-[1px]', 'mb-4')}>
                 Innovation & <span className="text-gold">Future Growth</span>
@@ -247,7 +247,7 @@ export default function AboutPage() {
       </section>
 
       {/* ===== WHY CHOOSE 1XPLAY ===== */}
-      <section className={clsx('py-[50px]', 'px-[5%]', 'bg-bg2', 'border-t', 'border-b', 'border-border')}>
+      <section className={clsx('py-10', 'px-[5%]', 'bg-bg2', 'border-t', 'border-b', 'border-border')}>
         <div className={clsx('max-w-[900px]', 'mx-auto', 'text-left', 'reveal')}>
           <div className="section-tag">Value Proposition</div>
           <h2 className="section-title">
@@ -265,7 +265,7 @@ export default function AboutPage() {
       <AboutFaq />
 
       {/* ===== FINAL CTA ===== */}
-      <section className={clsx('py-[60px]', 'px-[5%]', 'bg-bg', 'text-left', 'relative', 'overflow-hidden')}>
+      <section className={clsx('py-10', 'px-[5%]', 'bg-bg', 'text-left', 'relative', 'overflow-hidden')}>
         <div className={clsx('absolute', 'top-1/2', 'left-1/2', '-translate-x-1/2', '-translate-y-1/2', 'w-[800px]', 'h-[400px]', 'bg-[radial-gradient(ellipse,rgba(0,120,229,0.06)_0%,transparent_70%)]', 'pointer-events-none')} />
 
         <div className={clsx('relative', 'z-10', 'max-w-[750px]', 'mx-auto', 'reveal')}>

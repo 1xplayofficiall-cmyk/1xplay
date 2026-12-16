@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useRef, useState, useEffect } from "react";
-import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
+import { FaChevronLeft, FaChevronRight, FaStar } from "react-icons/fa";
 
 const reviews = [
   { text: "Best IPL betting experience I have had. The live odds update instantly and placing bets during matches feels seamless. Withdrawals hit my account same day.", name: "Rohit K.", location: "Mumbai, India", initials: "RK" },
@@ -141,7 +141,7 @@ export default function Testimonials() {
   const totalDots = reviews.length - visibleCards + 1;
 
   return (
-    <section className="py-[50px] px-[5%] bg-bg3 overflow-hidden relative">
+    <section className="py-10 px-[5%] bg-bg3 overflow-hidden relative">
       <div className="max-w-[1440px] mx-auto z-10 relative">
         
         {/* Header */}
@@ -195,12 +195,12 @@ export default function Testimonials() {
           {reviews.map((review) => (
             <div 
               key={review.name} 
-              className="w-full md:w-[calc(50%-10px)] lg:w-[calc(33.333%-14px)] shrink-0 snap-start bg-card border border-border rounded-2xl p-7 hover:border-[rgba(0,120,229,0.2)] transition-colors"
+              className="ui-card w-full md:w-[calc(50%-10px)] lg:w-[calc(33.333%-14px)] shrink-0 snap-start p-7"
             >
               {/* Stars */}
-              <div className="flex gap-1 mb-4 text-[15px]">
+              <div className="flex gap-1 mb-4">
                 {Array(5).fill(0).map((_, i) => (
-                  <span key={i} className="text-gold">⭐</span>
+                  <FaStar key={i} className="h-[15px] w-[15px] text-gold" aria-hidden />
                 ))}
               </div>
               {/* Text */}

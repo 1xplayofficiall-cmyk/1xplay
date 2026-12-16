@@ -324,7 +324,7 @@ export default function HighlightsPage() {
         </div>
 
         {/* Hero */}
-        <section className="relative z-10 pt-[calc(var(--navbar-offset)+2rem)] pb-6 px-[5%]">
+        <section className="relative z-10 pt-[calc(var(--navbar-offset)+1.5rem)] pb-6 px-[5%]">
           <div className="max-w-[1400px] mx-auto">
             <motion.div
               initial={{ opacity: 0, y: 24 }}
@@ -346,7 +346,7 @@ export default function HighlightsPage() {
                 <h1 className="font-[var(--font-bebas)] text-[clamp(52px,8vw,96px)] tracking-[2px] leading-[0.9] text-white mb-4">
                   MATCH
                   <br />
-                  <span className="bg-gradient-to-r from-[#0078E5] via-[#01A3F6] to-[#5ecfff] bg-clip-text text-transparent drop-shadow-[0_0_40px_rgba(1,163,246,0.3)]">
+                  <span className="text-[#01A3F6]">
                     HIGHLIGHTS
                   </span>
                 </h1>
@@ -537,7 +537,7 @@ export default function HighlightsPage() {
         )}
 
         {/* Video archive */}
-        <section className="relative z-10 pb-28 px-[5%]">
+        <section className="relative z-10 pb-12 px-[5%]">
           <div className="max-w-[1400px] mx-auto">
             <div className="reveal flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
               <div>
@@ -592,7 +592,7 @@ export default function HighlightsPage() {
                 ))}
               </div>
             ) : error && videos.length === 0 ? (
-              <div className="reveal flex flex-col items-center justify-center py-24 text-center rounded-2xl border border-white/[0.06] bg-[#0a1220]/40">
+              <div className="reveal flex flex-col items-center justify-center py-12 text-center rounded-2xl border border-white/[0.06] bg-[#0a1220]/40">
                 <div className="w-16 h-16 rounded-2xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center mb-5">
                   <AlertTriangle className="w-8 h-8 text-amber-400" />
                 </div>
@@ -603,7 +603,7 @@ export default function HighlightsPage() {
                 </button>
               </div>
             ) : gridVideos.length === 0 && !featuredVideo ? (
-              <div className="reveal text-center py-24 text-muted rounded-2xl border border-white/[0.06] bg-[#0a1220]/40">
+              <div className="reveal text-center py-12 text-muted rounded-2xl border border-white/[0.06] bg-[#0a1220]/40">
                 No {activeFilter === "live" ? "live streams" : activeFilter === "highlights" ? "highlights" : "videos"} in the archive.
               </div>
             ) : (
@@ -627,7 +627,7 @@ export default function HighlightsPage() {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="reveal mt-20 relative rounded-2xl overflow-hidden"
+              className="reveal mt-10 relative rounded-2xl overflow-hidden"
             >
               <div className="absolute inset-0 bg-gradient-to-r from-[#0078E5]/20 via-[#01A3F6]/10 to-transparent" />
               <div className="absolute inset-0 border border-[#01A3F6]/20 rounded-2xl" />

@@ -70,9 +70,9 @@ const socialLinks = [
 
 export default function Footer() {
   return (
-    <footer className={clsx('bg-bg2', 'border-t', 'border-border', 'pt-20', 'pb-10', 'px-[5%]')}>
+    <footer className={clsx('bg-bg2', 'border-t', 'border-border', 'pt-12', 'pb-10', 'px-[5%]')}>
       {/* Top Grid */}
-      <div className={clsx('grid', 'grid-cols-12', 'gap-4', 'md:gap-0', 'mb-[60px]')}>
+      <div className={clsx('grid', 'grid-cols-12', 'gap-4', 'md:gap-0', 'mb-8')}>
         {/* Brand */}
         <div className={clsx('col-span-12', 'md:col-span-4', 'md:pr-3')}>
           <div className={clsx('font-[var(--font-bebas)]', 'text-[36px]', 'tracking-[2px]', 'text-white', 'mb-4')}>

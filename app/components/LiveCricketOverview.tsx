@@ -1,4 +1,15 @@
 import clsx from "clsx";
+import {
+  FaCheck,
+  FaMobileAlt,
+  FaUniversity,
+  FaWallet,
+  FaFutbol,
+  FaHorse,
+  FaBasketballBall,
+  FaGlobe,
+} from "react-icons/fa";
+import { GiTennisBall, GiShuttlecock } from "react-icons/gi";
 
 /* ============================================================
    Home page long-form content — "Live Cricket Betting on 1Xplay".
@@ -81,9 +92,9 @@ const iplMarkets = [
 ];
 
 const paymentOptions = [
-  { icon: "📲", title: "UPI", desc: "Fast, everyday transfers through your favourite UPI apps." },
-  { icon: "🏦", title: "Net Banking", desc: "Direct, secure funding straight from your bank account." },
-  { icon: "👛", title: "Digital Wallets", desc: "Convenient wallet payments for quick top-ups." },
+  { Icon: FaMobileAlt, title: "UPI", desc: "Fast, everyday transfers through your favourite UPI apps." },
+  { Icon: FaUniversity, title: "Net Banking", desc: "Direct, secure funding straight from your bank account." },
+  { Icon: FaWallet, title: "Digital Wallets", desc: "Convenient wallet payments for quick top-ups." },
 ];
 
 const mobileActions = [
@@ -95,12 +106,12 @@ const mobileActions = [
 ];
 
 const otherSports = [
-  { icon: "⚽", label: "Football" },
-  { icon: "🎾", label: "Tennis" },
-  { icon: "🏇", label: "Horse Racing" },
-  { icon: "🏸", label: "Badminton" },
-  { icon: "🏀", label: "Basketball" },
-  { icon: "🌍", label: "Other international events" },
+  { Icon: FaFutbol, label: "Football" },
+  { Icon: GiTennisBall, label: "Tennis" },
+  { Icon: FaHorse, label: "Horse Racing" },
+  { Icon: GiShuttlecock, label: "Badminton" },
+  { Icon: FaBasketballBall, label: "Basketball" },
+  { Icon: FaGlobe, label: "Other international events" },
 ];
 
 const casinoGames = [
@@ -182,7 +193,7 @@ function BlockHeader({
   );
 }
 
-const proseP = clsx("text-[15px]", "text-muted", "leading-[1.9]", "font-light", "max-w-[860px]");
+const proseP = clsx("text-[15px]", "text-muted", "leading-[1.9]", "font-light", "max-w-[860px]", "mx-auto", "text-center");
 
 function CheckList({ items, cols = 2 }: { items: readonly string[]; cols?: 1 | 2 | 3 }) {
   return (
@@ -230,7 +241,7 @@ function CheckList({ items, cols = 2 }: { items: readonly string[]; cols?: 1 | 2
               "font-bold"
             )}
           >
-            ✓
+            <FaCheck className="h-3 w-3" aria-hidden />
           </span>
           <span className={clsx("text-[14px]", "text-white", "font-medium")}>{item}</span>
         </div>
@@ -272,7 +283,7 @@ function PillGrid({ items }: { items: readonly string[] }) {
 
 export default function LiveCricketOverview() {
   return (
-    <section className={clsx("py-[50px]", "px-[5%]", "bg-bg2", "relative", "overflow-hidden")}>
+    <section className={clsx("py-10", "px-[5%]", "bg-bg2", "relative", "overflow-hidden")}>
       {/* Decorative glow */}
       <div
         className={clsx(
@@ -286,7 +297,7 @@ export default function LiveCricketOverview() {
         )}
       />
 
-      <div className={clsx("max-w-[1200px]", "mx-auto", "relative", "z-10", "space-y-16")}>
+      <div className={clsx("max-w-[1200px]", "mx-auto", "relative", "z-10", "space-y-10")}>
         {/* ── Intro ── */}
         <div className="reveal">
           <BlockHeader tag="Live Cricket Betting" title="Your Trusted" highlight="Cricket Betting ID Platform" />
@@ -450,37 +461,10 @@ export default function LiveCricketOverview() {
             {paymentOptions.map((item) => (
               <div
                 key={item.title}
-                className={clsx(
-                  "bg-card",
-                  "border",
-                  "border-border",
-                  "rounded-2xl",
-                  "p-6",
-                  "hover:border-[rgba(0,120,229,0.3)]",
-                  "hover:bg-card2",
-                  "transition-all",
-                  "duration-300",
-                  "group"
-                )}
+                className={clsx("ui-card", "group", "p-6")}
               >
-                <div
-                  className={clsx(
-                    "w-12",
-                    "h-12",
-                    "rounded-xl",
-                    "bg-[rgba(0,120,229,0.1)]",
-                    "border",
-                    "border-[rgba(0,120,229,0.2)]",
-                    "flex",
-                    "items-center",
-                    "justify-center",
-                    "text-[22px]",
-                    "mb-4",
-                    "group-hover:scale-110",
-                    "transition-transform"
-                  )}
-                >
-                  {item.icon}
+                <div className={clsx("ui-icon-tile", "w-12", "h-12", "mb-4")}>
+                  <item.Icon className="h-5 w-5" aria-hidden />
                 </div>
                 <h3 className={clsx("text-[15px]", "font-semibold", "text-white", "mb-2")}>{item.title}</h3>
                 <p className={clsx("text-[13px]", "text-muted", "leading-[1.7]", "font-light")}>{item.desc}</p>
@@ -520,24 +504,11 @@ export default function LiveCricketOverview() {
               <div
                 key={s.label}
                 className={clsx(
-                  "bg-card",
-                  "border",
-                  "border-border",
-                  "rounded-2xl",
-                  "p-5",
-                  "flex",
-                  "flex-col",
-                  "items-center",
-                  "text-center",
-                  "gap-2.5",
-                  "hover:border-[rgba(0,120,229,0.3)]",
-                  "hover:bg-card2",
-                  "transition-all",
-                  "duration-300",
-                  "group"
+                  "ui-card", "group", "p-5",
+                  "flex", "flex-col", "items-center", "text-center", "gap-3"
                 )}
               >
-                <span className={clsx("text-[26px]", "group-hover:scale-110", "transition-transform")}>{s.icon}</span>
+                <span className={clsx("ui-icon-tile", "w-11", "h-11")}><s.Icon className="h-5 w-5" aria-hidden /></span>
                 <span className={clsx("text-[13px]", "text-white", "font-medium")}>{s.label}</span>
               </div>
             ))}
@@ -590,9 +561,7 @@ export default function LiveCricketOverview() {
                     "w-9",
                     "h-9",
                     "rounded-lg",
-                    "bg-gradient-to-r",
-                    "from-blue-600",
-                    "to-cyan-500",
+                    "bg-[#0078E5]",
                     "flex",
                     "items-center",
                     "justify-center",

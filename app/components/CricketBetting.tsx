@@ -5,11 +5,15 @@ import React, { useEffect, useRef } from "react";
 import gsap from "gsap";
 import LiveCricketWidget from "./LiveCricketWidget";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import {
+  FaTrophy, FaGlobe, FaBolt, FaChartBar, FaSatelliteDish,
+  FaMobileAlt, FaTicketAlt, FaRocket, FaBullseye, FaLock, FaCog,
+} from "react-icons/fa";
 
 const cricketFeatures = [
-  { emoji: "🏆", title: "IPL Cricket Betting", desc: "Live odds, ball-by-ball markets", status: "LIVE ▸", statusColor: "text-green" },
-  { emoji: "🌍", title: "International Matches", desc: "T20, ODI, Test cricket", status: "Coming Up ▸", statusColor: "text-muted" },
-  { emoji: "⚡", title: "Instant Cricket ID", desc: "Fast account setup, secure access", status: "Get ID ▸", statusColor: "text-gold" },
+  { Icon: FaTrophy, title: "IPL Cricket Betting", desc: "Live odds, ball-by-ball markets", status: "LIVE ▸", statusColor: "text-green" },
+  { Icon: FaGlobe, title: "International Matches", desc: "T20, ODI, Test cricket", status: "Coming Up ▸", statusColor: "text-muted" },
+  { Icon: FaBolt, title: "Instant Cricket ID", desc: "Fast account setup, secure access", status: "Get ID ▸", statusColor: "text-gold" },
 ];
 
 export default function CricketBetting() {
@@ -170,8 +174,8 @@ export default function CricketBetting() {
   };
 
   return (
-    <section ref={containerRef} id="cricket" className={clsx('py-[50px]', 'px-[5%]', 'bg-bg', 'overflow-hidden')}>
-      <div className={clsx('grid', 'grid-cols-1', 'lg:grid-cols-2', 'gap-20', 'items-center')} style={{ transformStyle: "preserve-3d" }}>
+    <section ref={containerRef} id="cricket" className={clsx('py-10', 'px-[5%]', 'bg-bg', 'overflow-hidden')}>
+      <div className={clsx('grid', 'grid-cols-1', 'lg:grid-cols-2', 'gap-10', 'items-center')} style={{ transformStyle: "preserve-3d" }}>
         {/* Left: Live Match Card */}
         <LiveCricketWidget/>
 
@@ -184,15 +188,14 @@ export default function CricketBetting() {
           {/* Feature Cards */}
           <div className={clsx('flex', 'flex-col', 'gap-3.5', 'mb-9')}>
             {cricketFeatures.map((f) => (
-              <div 
-                key={f.title} 
+              <div
+                key={f.title}
                 className={clsx(
-                  'flex', 'items-center', 'gap-3.5', 'p-4', 'bg-card', 'rounded-[10px]', 
-                  'border', 'border-border', 'reveal-feature-item', 'hover:border-gold/30', 
-                  'hover:bg-card2', 'transition-all', 'duration-300', 'cursor-pointer'
+                  'ui-card', 'group', 'flex', 'items-center', 'gap-3.5', 'p-4',
+                  'reveal-feature-item', 'cursor-pointer'
                 )}
               >
-                <span className="text-[22px]">{f.emoji}</span>
+                <span className={clsx('ui-icon-tile', 'w-9', 'h-9')}><f.Icon className="h-[18px] w-[18px]" aria-hidden /></span>
                 <div className="flex-1">
                   <div className={clsx('text-[14px]', 'font-semibold', 'text-white', 'mb-0.5')}>{f.title}</div>
                   <div className={clsx('text-[12px]', 'text-muted')}>{f.desc}</div>
@@ -209,9 +212,9 @@ export default function CricketBetting() {
       </div>
 
       {/* IPL Cricket Betting Experience Section */}
-      <div className={clsx('mt-20', 'max-w-[1200px]', 'mx-auto')}>
+      <div className={clsx('mt-10', 'max-w-[1200px]', 'mx-auto')}>
         {/* Section Header */}
-        <div className={clsx('text-left', 'sm:text-center', 'mb-12', 'reveal-ipl-header')}>
+        <div className={clsx('text-left', 'sm:text-center', 'mb-8', 'reveal-ipl-header')}>
           <div className={clsx('section-tag', 'justify-center')}>IPL Betting</div>
           <h2 className="section-title">
             Best IPL Cricket <span className="text-gold">Betting Experience</span>
@@ -222,25 +225,23 @@ export default function CricketBetting() {
         </div>
 
         {/* IPL Features Grid */}
-        <div className={clsx('grid', 'grid-cols-2', 'md:grid-cols-3', 'gap-3', 'mb-12')}>
+        <div className={clsx('grid', 'grid-cols-2', 'md:grid-cols-3', 'gap-3', 'mb-8')}>
           {[
-            { icon: '📊', label: 'Live score updates' },
-            { icon: '⚡', label: 'Fast betting markets' },
-            { icon: '📡', label: 'Real time match tracking' },
-            { icon: '📱', label: 'Mobile optimized betting' },
-            { icon: '🎫', label: 'Instant cricket ID access' },
-            { icon: '🚀', label: 'Smooth gaming performance' },
+            { Icon: FaChartBar, label: 'Live score updates' },
+            { Icon: FaBolt, label: 'Fast betting markets' },
+            { Icon: FaSatelliteDish, label: 'Real time match tracking' },
+            { Icon: FaMobileAlt, label: 'Mobile optimized betting' },
+            { Icon: FaTicketAlt, label: 'Instant cricket ID access' },
+            { Icon: FaRocket, label: 'Smooth gaming performance' },
           ].map((item) => (
             <div
               key={item.label}
               className={clsx(
-                'flex', 'items-center', 'gap-3', 'p-4',
-                'bg-card', 'border', 'border-border', 'rounded-xl',
-                'hover:border-[rgba(0,120,229,0.3)]', 'transition-all',
-                'group', 'reveal-ipl-grid-item', 'cursor-pointer', 'hover:bg-card2'
+                'ui-card', 'group', 'flex', 'items-center', 'gap-3', 'p-4',
+                'reveal-ipl-grid-item', 'cursor-pointer'
               )}
             >
-              <span className={clsx('text-[20px]', 'group-hover:scale-110', 'transition-transform')}>{item.icon}</span>
+              <span className={clsx('ui-icon-tile', 'w-9', 'h-9')}><item.Icon className="h-[18px] w-[18px]" aria-hidden /></span>
               <span className={clsx('text-[14px]', 'text-white', 'font-medium')}>{item.label}</span>
             </div>
           ))}
@@ -249,8 +250,8 @@ export default function CricketBetting() {
         {/* Content Cards */}
         <div className={clsx('grid', 'grid-cols-1', 'md:grid-cols-3', 'gap-5', 'mb-10')}>
           {/* User Experience */}
-          <div className={clsx('bg-card/60', 'backdrop-blur-sm', 'border', 'border-border', 'rounded-2xl', 'p-6', 'hover:border-[rgba(0,120,229,0.3)]', 'transition-all', 'reveal-ipl-card', 'cursor-pointer', 'hover:bg-card2')}>
-            <div className={clsx('w-10', 'h-10', 'rounded-lg', 'bg-[rgba(0,120,229,0.1)]', 'border', 'border-[rgba(0,120,229,0.2)]', 'flex', 'items-center', 'justify-center', 'text-[18px]', 'mb-4')}>🎯</div>
+          <div className={clsx('ui-card', 'group', 'p-6', 'reveal-ipl-card', 'cursor-pointer')}>
+            <div className={clsx('ui-icon-tile', 'w-10', 'h-10', 'mb-4')}><FaBullseye className="h-[18px] w-[18px]" aria-hidden /></div>
             <h4 className={clsx('font-[var(--font-syne)]', 'font-bold', 'text-white', 'text-[15px]', 'mb-2')}>User Experience</h4>
             <p className={clsx('text-[13px]', 'text-muted', 'leading-[1.7]')}>
               The platform handles live sports traffic efficiently which helps users enjoy uninterrupted betting experiences during important IPL matches.
@@ -258,8 +259,8 @@ export default function CricketBetting() {
           </div>
 
           {/* Security */}
-          <div className={clsx('bg-card/60', 'backdrop-blur-sm', 'border', 'border-border', 'rounded-2xl', 'p-6', 'hover:border-[rgba(0,120,229,0.3)]', 'transition-all', 'reveal-ipl-card', 'cursor-pointer', 'hover:bg-card2')}>
-            <div className={clsx('w-10', 'h-10', 'rounded-lg', 'bg-[rgba(0,120,229,0.1)]', 'border', 'border-[rgba(0,120,229,0.2)]', 'flex', 'items-center', 'justify-center', 'text-[18px]', 'mb-4')}>🔒</div>
+          <div className={clsx('ui-card', 'group', 'p-6', 'reveal-ipl-card', 'cursor-pointer')}>
+            <div className={clsx('ui-icon-tile', 'w-10', 'h-10', 'mb-4')}><FaLock className="h-[18px] w-[18px]" aria-hidden /></div>
             <h4 className={clsx('font-[var(--font-syne)]', 'font-bold', 'text-white', 'text-[15px]', 'mb-2')}>Security</h4>
             <p className={clsx('text-[13px]', 'text-muted', 'leading-[1.7]')}>
               Cricket fans looking for the best cricket betting ID experience often choose 1xPlay because of its easy interface, secure systems and responsive sports betting environment.
@@ -267,8 +268,8 @@ export default function CricketBetting() {
           </div>
 
           {/* Platform Reliability */}
-          <div className={clsx('bg-card/60', 'backdrop-blur-sm', 'border', 'border-border', 'rounded-2xl', 'p-6', 'hover:border-[rgba(0,120,229,0.3)]', 'transition-all', 'reveal-ipl-card', 'cursor-pointer', 'hover:bg-card2')}>
-            <div className={clsx('w-10', 'h-10', 'rounded-lg', 'bg-[rgba(0,120,229,0.1)]', 'border', 'border-[rgba(0,120,229,0.2)]', 'flex', 'items-center', 'justify-center', 'text-[18px]', 'mb-4')}>⚙️</div>
+          <div className={clsx('ui-card', 'group', 'p-6', 'reveal-ipl-card', 'cursor-pointer')}>
+            <div className={clsx('ui-icon-tile', 'w-10', 'h-10', 'mb-4')}><FaCog className="h-[18px] w-[18px]" aria-hidden /></div>
             <h4 className={clsx('font-[var(--font-syne)]', 'font-bold', 'text-white', 'text-[15px]', 'mb-2')}>Platform Reliability</h4>
             <p className={clsx('text-[13px]', 'text-muted', 'leading-[1.7]')}>
               During IPL season users can enjoy live score updates, fast betting markets, real time match tracking, and mobile optimized betting with instant cricket ID access.

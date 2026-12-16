@@ -68,7 +68,7 @@ export default function ResponsibleGamblingPage() {
       </div>
 
       {/* HERO SECTION */}
-      <section className="relative z-10 px-6 pt-36 pb-16">
+      <section className="relative z-10 px-6 pt-[calc(var(--navbar-offset)+1.5rem)] pb-10">
         <div className="mx-auto max-w-5xl text-left sm:text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -124,7 +124,7 @@ export default function ResponsibleGamblingPage() {
       </section>
 
       {/* WARNING SIGNS & TIPS */}
-      <section className="relative z-10 px-6 py-16">
+      <section className="relative z-10 px-6 py-10">
         <div className="mx-auto max-w-5xl">
           <div className="grid gap-10 md:grid-cols-2">
             
@@ -182,9 +182,9 @@ export default function ResponsibleGamblingPage() {
       </section>
 
       {/* SECURITY & HELP */}
-      <section className="relative z-10 px-6 py-16 border-t border-border bg-bg2">
+      <section className="relative z-10 px-6 py-10 border-t border-border bg-bg2">
         <div className="mx-auto max-w-5xl">
-          <div className="grid gap-12 md:grid-cols-12 items-center">
+          <div className="grid gap-8 md:grid-cols-12 items-center">
             {/* Left: Content */}
             <div className="md:col-span-7 reveal">
               <span className="section-tag">Player Assistance</span>
@@ -227,7 +227,7 @@ export default function ResponsibleGamblingPage() {
       </section>
 
       {/* COMMITMENT FOOTER */}
-      <section className="relative z-10 px-6 py-20 text-center relative overflow-hidden bg-bg">
+      <section className="relative z-10 px-6 py-12 text-center relative overflow-hidden bg-bg">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-[radial-gradient(ellipse,rgba(0,120,229,0.06)_0%,transparent_70%)] pointer-events-none" />
 
         <div className="relative z-10 max-w-[750px] mx-auto reveal">

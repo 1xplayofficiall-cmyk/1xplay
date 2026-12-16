@@ -49,11 +49,10 @@ export default function RootLayout({
       data-scroll-behavior="smooth"
     >
       <body className="min-h-screen flex flex-col">
-        <ContentProtection />
+        {/* <ContentProtection /> */}
         <GoogleAnalytics />
         <GlobalJsonLd />
         <SmoothScroll />
-        <Preloader />
         <Navbar />
         <main className="flex-1 flex flex-col">{children}</main>
         <Footer />

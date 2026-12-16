@@ -4,9 +4,9 @@ import React from "react";
 
 export default function Security() {
   return (
-    <section className="py-24 bg-surface-container-lowest relative z-10 reveal">
+    <section className="py-12 bg-surface-container-lowest relative z-10 reveal">
       <div className="max-w-[1440px] mx-auto px-4 md:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
           {/* Left: Text */}
           <div className="space-y-6">
             <h2 className="font-[var(--font-montserrat)] text-[28px] md:text-[32px] font-[800] leading-[1.2] text-on-surface text-glow">

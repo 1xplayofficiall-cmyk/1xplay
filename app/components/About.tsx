@@ -5,6 +5,7 @@ import Image from "next/image";
 import React, { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { FaGlobe, FaChartLine, FaGamepad } from "react-icons/fa";
 
 export default function About() {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -93,20 +94,20 @@ export default function About() {
   }, []);
 
   return (
-    <section ref={containerRef} className={clsx('py-[50px]', 'px-[5%]', 'bg-bg2', 'relative', 'overflow-hidden')}>
+    <section ref={containerRef} className={clsx('py-10', 'px-[5%]', 'bg-bg2', 'relative', 'overflow-hidden')}>
       {/* Decorative Glow */}
       <div className={clsx('absolute', 'top-1/2', 'left-[-10%]', 'w-[400px]', 'h-[400px]', 'bg-blue-glow', 'blur-[120px]', 'rounded-full', 'pointer-events-none')} />
       <div className={clsx('absolute', 'bottom-[-10%]', 'right-[-5%]', 'w-[500px]', 'h-[500px]', 'bg-blue-500/10', 'blur-[150px]', 'rounded-full', 'pointer-events-none')} />
 
       <div className={clsx('max-w-[1440px]', 'mx-auto', 'relative', 'z-10')}>
-        <div className={clsx('grid', 'grid-cols-1', 'lg:grid-cols-12', 'gap-12', 'items-center')}>
+        <div className={clsx('grid', 'grid-cols-1', 'lg:grid-cols-12', 'gap-8', 'items-center')}>
           
           {/* Left Side: Brand Visual & Stats */}
           <div ref={leftRef} className={clsx('lg:col-span-5', 'space-y-8')}>
             <div>
               <div className="section-tag"> About</div>
               <h2 className={clsx('section-title', 'flex','items-center','gap-2.5')} >
-                <span style={{ background: 'linear-gradient(90deg, #0078E5, #01A3F6)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>
+                <span style={{ color: '#01A3F6' }}>
                     <Image src="/1xplay.webp" alt="1XPlay" width={190} height={190} className="object-contain" />
                 </span>
               </h2>
@@ -134,8 +135,8 @@ export default function About() {
             <div className={clsx('bg-card/40', 'backdrop-blur-md', 'border', 'border-border', 'p-8', 'md:p-10', 'rounded-2xl', 'space-y-6', 'hover:border-[#0078E5]/20', 'transition-all', 'shadow-xl')}>
               
               <div className={clsx('flex', 'gap-4', 'items-start')}>
-                <div className={clsx('w-8', 'h-8', 'rounded-lg', 'bg-[#0078E5]/10', 'border', 'border-[#0078E5]/20', 'flex', 'items-center', 'justify-center', 'text-[#0078E5]', 'shrink-0', 'mt-1')}>
-                  🌐
+                <div className={clsx('ui-icon-tile', 'w-8', 'h-8', 'shrink-0', 'mt-1')}>
+                  <FaGlobe className="h-4 w-4" aria-hidden />
                 </div>
                 <div>
                   <h4 className={clsx('font-[var(--font-syne)]', 'font-bold', 'text-white', 'text-[16px]', 'mb-1.5')}>User-Centric Performance</h4>
@@ -148,12 +149,12 @@ export default function About() {
               <div className={clsx('w-full', 'h-[1px]', 'bg-border')} />
 
               <div className={clsx('flex', 'gap-4', 'items-start')}>
-                <div className={clsx('w-8', 'h-8', 'rounded-lg', 'bg-[#0078E5]/10', 'border', 'border-[#0078E5]/20', 'flex', 'items-center', 'justify-center', 'text-[#0078E5]', 'shrink-0', 'mt-1')}>
-                  📈
+                <div className={clsx('ui-icon-tile', 'w-8', 'h-8', 'shrink-0', 'mt-1')}>
+                  <FaChartLine className="h-4 w-4" aria-hidden />
                 </div>
                 <div>
                   <h4 className={clsx('font-[var(--font-syne)]', 'font-bold', 'text-white', 'text-[16px]', 'mb-1.5')}>Continuous Innovation</h4>
-                  <p className={clsx('text-[14px]','leading-[1.7]')} style={{ background: 'linear-gradient(90deg, #0078E5, #01A3F6)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>
+                  <p className={clsx('text-[14px]','leading-[1.7]')} style={{ color: '#01A3F6' }}>
                     At 1xPlay we continuously improve our systems gaming options and mobile performance to stay ahead in the online gaming industry. We focus on building trust providing reliable support and delivering premium entertainment experiences for global users.
                   </p>
                 </div>
@@ -163,7 +164,7 @@ export default function About() {
 
               {/* Highlight Card for the last paragraph */}
               <div className={clsx('bg-[#0078E5]/5', 'border', 'border-[#0078E5]/20', 'p-5', 'rounded-xl', 'flex', 'gap-4', 'items-start')}>
-                <div className={clsx('text-[20px]', 'shrink-0')}>🎮</div>
+                <div className={clsx('shrink-0', 'text-[#0078E5]')}><FaGamepad className="h-5 w-5" aria-hidden /></div>
                 <p className={clsx('text-[14px]', 'font-medium', 'text-muted', 'leading-[1.6]')} >
                   The platform is designed for users who enjoy online casino gaming cricket betting live sports action and modern digital entertainment from one place.
                 </p>

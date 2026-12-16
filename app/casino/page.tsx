@@ -9,31 +9,8 @@ import { FaCheck, FaExclamationTriangle, FaArrowRight, FaCoins, FaMobileAlt } fr
 import ScrollReveal from "../components/ScrollReveal";
 import { SportHero } from "../components/SportHeroMedia";
 import { EyebrowHead, WideBlock, SplitMedia } from "../components/SportPageBlocks";
-import CasinoGamesMarquee, { type CasinoGameCard } from "../components/CasinoGamesMarquee";
 
 const ACCENT = "#01A3F6";
-
-const games: CasinoGameCard[] = [
-  { name: "Play Now", href: "https://www.1xplay.games/", image: "/money_heist.png", badge: "hot" },
-  { name: "Play Now", href: "https://www.1xplay.games/", image: "/lucy_game.png", badge: null },
-  { name: "Play Now", href: "https://www.1xplay.games/", image: "/aviator.jpg", badge: "new" },
-  { name: "Play Now", href: "https://www.1xplay.games/", image: "/teen_pati.png", badge: "hot" },
-  { name: "Play Now", href: "https://www.1xplay.games/", image: "/disco_club.png", badge: "new" },
-  { name: "Play Now", href: "https://www.1xplay.games/", image: "/naughty_button.png", badge: null },
-  { name: "Play Now", href: "https://www.1xplay.games/", image: "/chiken_road.jpeg", badge: "new" },
-  { name: "Play Now", href: "https://www.1xplay.games/", image: "/campus_crush.jpeg", badge: null },
-  { name: "Play Now", href: "https://www.1xplay.games/", image: "/f1.png", badge: "hot" },
-  { name: "Play Now", href: "https://www.1xplay.games/", image: "/ramp.jpeg", badge: null },
-  { name: "Play Now", href: "https://www.1xplay.games/", image: "/casino_game1.png", badge: null },
-  { name: "Play Now", href: "https://www.1xplay.games/", image: "/casino_game2.png", badge: null },
-  { name: "Play Now", href: "https://www.1xplay.games/", image: "/casino_game3.png", badge: null },
-  { name: "Play Now", href: "https://www.1xplay.games/", image: "/casino_game4.png", badge: null },
-  { name: "Play Now", href: "https://www.1xplay.games/", image: "/casino_game5.png", badge: null },
-  { name: "Play Now", href: "https://www.1xplay.games/", image: "/casino_game6.png", badge: null },
-  { name: "Play Now", href: "https://www.1xplay.games/", image: "/casino_game7.png", badge: null },
-  { name: "Play Now", href: "https://www.1xplay.games/", image: "/casino_game8.png", badge: null },
-  { name: "Play Now", href: "https://www.1xplay.games/", image: "/casino_game9.png", badge: null },
-];
 
 const gameTabs = [
   { id: "aviator", label: "Aviator (Crash Game)", emoji: "✈️" },
@@ -242,7 +219,7 @@ export default function CasinoPage() {
       </div>
 
       {/* ── Hero ── */}
-      <SportHero src="/casino.png" alt="Casino Gaming at 1xPlay" desktopPosition="object-right">
+      <SportHero src="/casino-hero.webp" alt="Casino cards, roulette wheel, chips, dice and slot machine at 1xPlay" cutout>
         <motion.div
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
@@ -290,10 +267,8 @@ Whether you are looking to learn basic card mechanics or explore digital table v
         </motion.div>
       </SportHero>
 
-      <CasinoGamesMarquee games={games} />
-
       {/* ── Editorial flow ── */}
-      <div className="relative z-10 px-[5%] py-[70px] md:py-[100px] space-y-[72px] md:space-y-[110px]">
+      <div className="bands relative z-10 px-[5%]">
         {/* 01 — Intro */}
         <WideBlock num="01" eyebrow="Overview" title="Casino Games Online: Explore Popular Games at 1Xplay">
           <div className="max-w-3xl space-y-4">
@@ -722,14 +697,14 @@ Whether you are looking to learn basic card mechanics or explore digital table v
       <CasinoFaq />
 
       {/* ── Final CTA ── */}
-      <section className="relative z-10 px-[5%] pb-28">
-        <div className="mx-auto max-w-[1180px] relative overflow-hidden rounded-[28px] border border-[#01A3F6]/25 bg-gradient-to-br from-[#070C13] via-[#05080B] to-[#070C13] p-10 md:p-16 text-left sm:text-center">
+      <section className="relative z-10 px-[5%] pb-12">
+        <div className="mx-auto max-w-[1180px] relative overflow-hidden rounded-[28px] border border-[#01A3F6]/25 bg-gradient-to-br from-[#070C13] via-[#05080B] to-[#070C13] p-10 md:p-10 text-left sm:text-center">
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-[radial-gradient(ellipse,rgba(1,163,246,0.08)_0%,transparent_70%)] pointer-events-none" />
           <div className="relative z-10 max-w-[800px] mx-auto">
             <span className="section-tag justify-center mb-4">Join the Action</span>
             <h2 className="section-title">
               Join the Excitement at <br />
-              <span className="bg-gradient-to-r from-[#0078E5] via-[#01A3F6] to-[#7fd5ff] bg-clip-text text-transparent">1xPlay Casino</span>
+              <span className="text-[#01A3F6]">1xPlay Casino</span>
             </h2>
             <p className="text-muted text-[16px] md:text-[18px] leading-[1.8] font-light max-w-[620px] mx-auto mb-10">
               Create your account today and discover a world of premium online casino entertainment built for today&apos;s players. Enjoy quick setups, secure payouts, and smooth play.

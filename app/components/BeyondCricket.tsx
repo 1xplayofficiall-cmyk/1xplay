@@ -84,12 +84,12 @@ export default function BeyondCricket() {
   }, []);
 
   return (
-    <section ref={containerRef} className={clsx('py-[50px]', 'px-[5%]', 'bg-bg3', 'relative', 'overflow-hidden')}>
+    <section ref={containerRef} className={clsx('py-10', 'px-[5%]', 'bg-bg3', 'relative', 'overflow-hidden')}>
       <div className={clsx('absolute', 'top-[-10%]', 'right-[-5%]', 'w-[500px]', 'h-[500px]', 'bg-[radial-gradient(circle,rgba(0,120,229,0.04)_0%,transparent_70%)]', 'pointer-events-none')} />
 
       <div className={clsx('max-w-[1200px]', 'mx-auto')}>
         {/* Header */}
-        <div className={clsx('text-left', 'sm:text-center', 'mb-14', 'reveal-beyond-header')}>
+        <div className={clsx('text-left', 'sm:text-center', 'mb-8', 'reveal-beyond-header')}>
           <div className={clsx('section-tag', 'justify-center')}>Beyond Cricket</div>
           <h2 className="section-title">
             Entertainment Beyond<br />Cricket and <span className="text-gold">Casino Games</span>
@@ -104,7 +104,7 @@ export default function BeyondCricket() {
           Sports available on the platform include:
         </h3>
 
-        <div ref={gridRef} className={clsx('grid', 'grid-cols-2', 'md:grid-cols-3', 'lg:grid-cols-6', 'gap-4', 'mb-12')}>
+        <div ref={gridRef} className={clsx('grid', 'grid-cols-2', 'md:grid-cols-3', 'lg:grid-cols-6', 'gap-4', 'mb-8')}>
           {sports.map((sport) => (
             <Link
               href={sport.href} 

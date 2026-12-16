@@ -55,9 +55,9 @@ export default function Contact() {
   };
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-25 sm:px-6 lg:px-8 lg:py-24">
+    <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-12">
       {/* Title */}
-      <div className="text-left sm:text-center max-w-3xl mx-auto mb-16">
+      <div className="text-left sm:text-center max-w-3xl mx-auto mb-8">
         <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
          Contact 1xPlay
 
@@ -68,7 +68,7 @@ export default function Contact() {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start max-w-6xl mx-auto">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start max-w-6xl mx-auto">
         
         {/* Contact Form: 7 cols */}
         <div className="lg:col-span-7 glass-panel rounded-3xl p-6 sm:p-10 border border-white/10 relative">

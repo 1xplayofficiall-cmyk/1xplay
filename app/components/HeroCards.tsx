@@ -2,8 +2,9 @@
 import clsx from "clsx"
 import Link from "next/link";
 import { motion } from "framer-motion";
+import { FaDice, FaFutbol, FaBolt } from "react-icons/fa";
+import { GiCricketBat } from "react-icons/gi";
 const MotionLink = motion.create(Link);
-import { div } from "framer-motion/client"
 
 
 const  HeroCards = () =>{
@@ -26,13 +27,13 @@ const  HeroCards = () =>{
               }
             }
           }}
-          className={clsx('grid', 'grid-cols-1', 'sm:grid-cols-2', 'lg:grid-cols-4', 'gap-4', 'mt-12', 'w-full')}
+          className={clsx('grid', 'grid-cols-1', 'sm:grid-cols-2', 'lg:grid-cols-4', 'gap-4', 'mt-8', 'w-full')}
         >
           {[
-            { label: "Casino Games", emoji: "🎰", desc: "Slots, Roulette & Blackjack", href: "/casino" },
-            { label: "Cricket Betting", emoji: "🏏", desc: "Live Odds & IPL Matches", href: "/cricket" },
-            { label: "Sports Betting", emoji: "⚽", desc: "Football & Tennis Leagues", href: "/soccer" },
-            { label: "Fast Withdrawals", emoji: "⚡", desc: "Instant & Secure Payouts", href: "/withdrawal" }
+            { label: "Casino Games", Icon: FaDice, desc: "Slots, Roulette & Blackjack", href: "/casino" },
+            { label: "Cricket Betting", Icon: GiCricketBat, desc: "Live Odds & IPL Matches", href: "/cricket" },
+            { label: "Sports Betting", Icon: FaFutbol, desc: "Football & Tennis Leagues", href: "/soccer" },
+            { label: "Fast Withdrawals", Icon: FaBolt, desc: "Instant & Secure Payouts", href: "/withdrawal" }
           ].map((item) => (
             <MotionLink
               href={item.href}
@@ -44,21 +45,12 @@ const  HeroCards = () =>{
               whileHover={{ scale: 1.04, borderColor: "rgba(6, 182, 212, 0.5)", backgroundColor: "rgba(255, 255, 255, 0.08)" }}
               whileTap={{ scale: 0.98 }}
               className={clsx(
-                'flex', 'items-center', 'gap-4', 'p-5',
-                'bg-[#0a192f]/40', 'backdrop-blur-md',
-                'border', 'border-white/10',
-                'rounded-2xl', 'text-left', 'transition-all', 'duration-300',
-                'group', 'cursor-pointer'
+                'ui-card', 'group', 'flex', 'items-center', 'gap-4', 'p-5',
+                'text-left', 'cursor-pointer'
               )}
             >
-              <div className={clsx(
-                'w-12', 'h-12', 'rounded-xl',
-                'bg-white/5', 'border', 'border-white/10',
-                'group-hover:bg-cyan-500/10', 'group-hover:border-cyan-500/30',
-                'flex', 'items-center', 'justify-center',
-                'text-2xl', 'transition-all', 'duration-300'
-              )}>
-                {item.emoji}
+              <div className={clsx('ui-icon-tile', 'w-12', 'h-12')}>
+                <item.Icon className="h-6 w-6" aria-hidden />
               </div>
               <div>
                 <h3 className={clsx('text-white', 'font-bold', 'text-[15px]', 'group-hover:text-cyan-400', 'transition-colors')}>

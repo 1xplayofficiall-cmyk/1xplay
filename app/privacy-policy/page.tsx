@@ -81,7 +81,7 @@ export default function PrivacyPolicyPage() {
       <ScrollReveal />
 
       {/* ===== HERO SECTION ===== */}
-      <section className={clsx('relative', 'pt-[150px]', 'pb-[80px]', 'px-[5%]', 'bg-bg', 'overflow-hidden')}>
+      <section className={clsx('relative', 'pt-[calc(var(--navbar-offset)+1.5rem)]', 'pb-10', 'px-[5%]', 'bg-bg', 'overflow-hidden')}>
         <div className={clsx('absolute', 'top-1/2', 'left-1/2', '-translate-x-1/2', '-translate-y-1/2', 'w-[800px]', 'h-[600px]', 'bg-[radial-gradient(ellipse,rgba(0,120,229,0.06)_0%,transparent_70%)]', 'pointer-events-none')} />
 
         <div className={clsx('max-w-[1200px]', 'mx-auto', 'relative', 'z-10', 'text-left', 'sm:text-center', 'reveal')}>
@@ -97,9 +97,9 @@ export default function PrivacyPolicyPage() {
       </section>
 
       {/* ===== MAIN CONTENT ===== */}
-      <section className={clsx('pb-[120px]', 'px-[5%]', 'bg-bg')}>
+      <section className={clsx('pb-12', 'px-[5%]', 'bg-bg')}>
         <div className={clsx('max-w-[1200px]', 'mx-auto')}>
-          <div className={clsx('grid', 'grid-cols-1', 'lg:grid-cols-12', 'gap-12', 'items-start')}>
+          <div className={clsx('grid', 'grid-cols-1', 'lg:grid-cols-12', 'gap-8', 'items-start')}>
             
             {/* Left Sticky Sidebar (Desktop only) */}
             <aside className={clsx('hidden', 'lg:block', 'lg:col-span-4', 'sticky', 'top-[100px]', 'max-h-[calc(100vh-140px)]', 'overflow-y-auto', 'bg-bg2', 'border', 'border-border', 'rounded-2xl', 'p-6', 'custom-scrollbar')}>

@@ -18,7 +18,7 @@ export default function FaqSection({ faqs, className }: FaqSectionProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className={clsx("py-[50px]", "px-[5%]", "relative", "overflow-hidden", className)}>
+    <section className={clsx("py-10", "px-[5%]", "relative", "overflow-hidden", className)}>
       <div
         className={clsx(
           "absolute",
@@ -45,11 +45,10 @@ export default function FaqSection({ faqs, className }: FaqSectionProps) {
                 className={clsx(
                   "rounded-2xl",
                   "border",
-                  "border-border",
-                  "bg-card/70",
+                  "bg-white/[0.025]",
                   "overflow-hidden",
                   "transition-colors",
-                  isOpen ? "border-[rgba(0,120,229,0.35)]" : "hover:border-white/15"
+                  isOpen ? "border-[rgba(0,120,229,0.35)]" : "border-border hover:border-white/15"
                 )}
               >
                 <button

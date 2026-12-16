@@ -138,7 +138,7 @@ export default function AffiliatePage() {
       </div>
 
       {/* HERO SECTION */}
-      <section className="relative z-10 px-6 pt-36 pb-16">
+      <section className="relative z-10 px-6 pt-[calc(var(--navbar-offset)+1.5rem)] pb-10">
         <div className="mx-auto max-w-5xl text-left sm:text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -186,7 +186,7 @@ export default function AffiliatePage() {
       {/* PROGRAM BENEFITS */}
       <section className="relative z-10 px-6 py-12 border-t border-border bg-bg2">
         <div className="mx-auto max-w-6xl">
-          <div className="text-left sm:text-center mb-16">
+          <div className="text-left sm:text-center mb-8">
             <span className="section-tag justify-center">Benefits</span>
             <h2 className="section-title">
               Affiliate Program Benefits
@@ -218,9 +218,9 @@ export default function AffiliatePage() {
       </section>
 
       {/* HOW IT WORKS */}
-      <section className="relative z-10 px-6 py-16">
+      <section className="relative z-10 px-6 py-10">
         <div className="mx-auto max-w-5xl">
-          <div className="text-left sm:text-center mb-16">
+          <div className="text-left sm:text-center mb-8">
             <span className="section-tag justify-center">Onboarding</span>
             <h2 className="section-title">
               How the Program Works
@@ -260,9 +260,9 @@ export default function AffiliatePage() {
       </section>
 
       {/* TRACKING & REPORTING */}
-      <section className="relative z-10 px-6 py-16 border-t border-b border-border bg-bg2">
+      <section className="relative z-10 px-6 py-10 border-t border-b border-border bg-bg2">
         <div className="mx-auto max-w-5xl">
-          <div className="grid gap-12 md:grid-cols-12 items-center">
+          <div className="grid gap-8 md:grid-cols-12 items-center">
             {/* Left: Content */}
             <div className="md:col-span-6 reveal">
               <span className="section-tag">Analytics</span>
@@ -317,9 +317,9 @@ export default function AffiliatePage() {
       </section>
 
       {/* WHY CHOOSE 1XPLAY & SUPPORT */}
-      <section className="relative z-10 px-6 py-16">
+      <section className="relative z-10 px-6 py-10">
         <div className="mx-auto max-w-5xl">
-          <div className="text-left sm:text-center mb-16">
+          <div className="text-left sm:text-center mb-8">
             <span className="section-tag justify-center">Value Proposition</span>
             <h2 className="section-title">
               Why Choose 1xPlay Affiliate Program
@@ -343,7 +343,7 @@ export default function AffiliatePage() {
           </div>
 
           {/* DEDICATED SUPPORT BLOCK */}
-          <div className="mt-12 bg-card border border-border rounded-2xl p-8 reveal relative overflow-hidden group hover:border-gold/30 transition-all duration-300">
+          <div className="mt-8 bg-card border border-border rounded-2xl p-8 reveal relative overflow-hidden group hover:border-gold/30 transition-all duration-300">
             <div className="absolute -bottom-10 -right-10 w-[200px] h-[200px] bg-[radial-gradient(circle,rgba(0,120,229,0.06)_0%,transparent_70%)] pointer-events-none" />
             <h3 className="font-[var(--font-bebas)] text-[28px] text-white tracking-wider mb-4">
               Dedicated Affiliate Support
@@ -371,7 +371,7 @@ export default function AffiliatePage() {
       </section>
 
       {/* WHO CAN JOIN */}
-      <section className="relative z-10 px-6 py-16 border-t border-border bg-bg2">
+      <section className="relative z-10 px-6 py-10 border-t border-border bg-bg2">
         <div className="mx-auto max-w-5xl text-left sm:text-center">
           <span className="section-tag justify-center">Target Partners</span>
           <h2 className="section-title">
@@ -395,7 +395,7 @@ export default function AffiliatePage() {
       </section>
 
       {/* FINAL CTA */}
-      <section className="relative z-10 px-6 py-20 text-center relative overflow-hidden bg-bg">
+      <section className="relative z-10 px-6 py-12 text-center relative overflow-hidden bg-bg">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-[radial-gradient(ellipse,rgba(0,120,229,0.06)_0%,transparent_70%)] pointer-events-none" />
 
         <div className="relative z-10 max-w-[700px] mx-auto reveal">

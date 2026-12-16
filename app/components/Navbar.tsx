@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { GiShuttlecock, GiTennisBall, GiCricketBat } from "react-icons/gi";
-import { FaFutbol, FaHorse, FaDice } from "react-icons/fa";
+import { FaFutbol, FaHorse, FaDice, FaBars, FaTimes } from "react-icons/fa";
 
 const navLinks = [
   { name: "Home", href: "/" },
@@ -142,10 +142,11 @@ export default function Navbar() {
           
           {/* Mobile Toggle */}
           <button
-            className={clsx('lg:hidden', 'text-white', 'text-2xl', 'bg-transparent', 'border-none', 'cursor-pointer')}
+            className={clsx('lg:hidden', 'text-white', 'bg-transparent', 'border-none', 'cursor-pointer', 'p-1')}
             onClick={() => setIsOpen(!isOpen)}
+            aria-label={isOpen ? "Close menu" : "Open menu"}
           >
-            {isOpen ? "✕" : "☰"}
+            {isOpen ? <FaTimes className="h-6 w-6" aria-hidden /> : <FaBars className="h-6 w-6" aria-hidden />}
           </button>
         </div>
       </div>

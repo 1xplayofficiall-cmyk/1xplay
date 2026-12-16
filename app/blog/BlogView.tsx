@@ -62,7 +62,7 @@ export default function BlogView({
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[450px] bg-[radial-gradient(ellipse,rgba(1,163,246,0.1)_0%,transparent_65%)] pointer-events-none" />
 
         {/* Hero */}
-        <section className="relative z-10 pt-[120px] pb-10 px-[5%]">
+        <section className="relative z-10 pt-[calc(var(--navbar-offset)+1.5rem)] pb-10 px-[5%]">
           <div className="max-w-[1400px] mx-auto text-left sm:text-center">
             <motion.div
               initial={{ opacity: 0, y: 24 }}
@@ -71,7 +71,7 @@ export default function BlogView({
             >
               <h1 className="font-[var(--font-bebas)] text-[clamp(52px,8vw,96px)] tracking-[2px] leading-[0.9] text-white mb-4">
                 1x
-                <span className="bg-gradient-to-r from-[#0078E5] via-[#01A3F6] to-[#5ecfff] bg-clip-text leading-0 tracking-normal text-transparent">
+                <span className="text-[#01A3F6] leading-0 tracking-normal">
                   play
                 </span>{" "}
                 <span>Blog</span>
@@ -118,7 +118,7 @@ export default function BlogView({
         </section>
 
         {/* Post grid */}
-        <section className="relative z-10 px-[5%] pb-28">
+        <section className="relative z-10 px-[5%] pb-12">
           <div className="max-w-[1400px] mx-auto">
             <div className="flex items-center gap-3 mb-8">
               <span className="w-8 h-px bg-[#01A3F6]" />
@@ -231,7 +231,7 @@ export default function BlogView({
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="mt-16 relative rounded-2xl overflow-hidden"
+              className="mt-8 relative rounded-2xl overflow-hidden"
             >
               <div className="absolute inset-0 bg-gradient-to-r from-[#0078E5]/15 via-[#01A3F6]/10 to-transparent" />
               <div className="relative border border-[#01A3F6]/20 rounded-2xl px-8 py-10 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">

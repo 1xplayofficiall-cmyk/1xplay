@@ -129,12 +129,12 @@ body {
   color: #01A3F6;
   border: 1px solid var(--border);
 }
-.btn-ghost:hover { color: var(--white); border-color: rgba(255,255,255,0.2); background: linear-gradient(90deg, #0088FF, #02B3FF); transform: translateY(-1px); }
+.btn-ghost:hover { color: var(--white); border-color: rgba(255,255,255,0.2); background: #0088FF; transform: translateY(-1px); }
 .btn-gold {
-  background: linear-gradient(90deg, #0078E5, #01A3F6);
+  background: #0078E5;
   color: #ffffff;
 }
-.btn-gold:hover { background: linear-gradient(90deg, #0088FF, #02B3FF); transform: translateY(-1px); }
+.btn-gold:hover { background: #0088FF; transform: translateY(-1px); }
 .btn-red { background: var(--red); color: var(--white); }
 .btn-red:hover { background: #FF3C47; transform: translateY(-1px); }
 .btn-large { padding: 16px 26px; font-size: 15px; }
@@ -146,9 +146,10 @@ body {
   text-transform: uppercase;
   letter-spacing: 2px;
   color: var(--gold);
-  margin-bottom: 16px;
+  margin-bottom: 10px;
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 10px;
 }
 .section-tag::before {
@@ -164,14 +165,56 @@ body {
   letter-spacing: 0.8px;
   line-height: 1.2;
   color: var(--white);
-  margin-bottom: 16px;
+  margin-bottom: 12px;
+  text-align: center;
 }
 .section-desc {
   font-size: 16px;
   color: var(--muted);
-  max-width: 560px;
-  line-height: 1.7;
+  max-width: 760px;
+  line-height: 1.65;
   font-weight: 300;
+  text-align: center;
+  margin-inline: auto;
+}
+
+/* ============================================================
+   UNIFIED CARD + ICON-TILE SYSTEM
+   One premium look for every content card and icon badge across
+   the site so all sections read as a single system. Components
+   attach .ui-card / .ui-icon-tile and add only size + layout
+   utilities on top. Glassy overlay (not a fixed colour) so cards
+   sit consistently on every section background.
+   ============================================================ */
+.ui-card {
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  transition: border-color .3s ease, background-color .3s ease,
+    transform .3s ease, box-shadow .3s ease;
+}
+.ui-card:hover {
+  border-color: rgba(0, 120, 229, 0.45);
+  background: rgba(255, 255, 255, 0.045);
+  transform: translateY(-3px);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.35);
+}
+.ui-icon-tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: rgba(0, 120, 229, 0.12);
+  border: 1px solid rgba(0, 120, 229, 0.25);
+  color: var(--gold-dim);
+  transition: transform .3s ease, background-color .3s ease, border-color .3s ease;
+}
+.group:hover .ui-icon-tile,
+.ui-card:hover .ui-icon-tile {
+  background: rgba(0, 120, 229, 0.2);
+  border-color: rgba(0, 120, 229, 0.5);
+  transform: scale(1.07);
 }
 
 /* FLOATING ANIMATION */
@@ -393,18 +436,47 @@ body {
   }
 }
 
+/* Editorial (sport/casino) section headings: slightly smaller so long titles fit one line. */
+.section-title:has(+ .sp-body) { font-size: clamp(28px, 3.3vw, 44px); }
+
 /* ============================================================
-   MOBILE OPTIMIZATION — phones (<= 639px)
-   Section headings/intro copy align to the LEFT, while CTA
-   button groups stay CENTERED. Applies site-wide via the
-   shared .section-* classes; raw headings are handled per
-   component with `text-left sm:text-center`.
+   ALIGNMENT — section tags, headings and their intro copy are
+   centred. Card/grid text nested deeper keeps its own alignment.
    ============================================================ */
-@media (max-width: 639px) {
-  .section-title,
-  .section-desc { text-align: left; }
-  .section-tag { justify-content: flex-start; }
+.section-title ~ p,
+.sp-body > p,
+.sp-body > div[class*="max-w"] { text-align: center; margin-inline: auto; max-width: 900px; }
+.section-title ~ div > p { text-align: center; }
+.section-title ~ div[class*="max-w"] { margin-inline: auto; }
+
+/* ============================================================
+   FLAT DESIGN — no gradients anywhere.
+   Gradient fills become the solid start colour; fades to
+   transparent (image overlays) become a light flat tint;
+   gradient text becomes solid accent text; decorative radial
+   glows and masks are removed.
+   ============================================================ */
+[class*="bg-gradient-"],
+[class*="bg-linear-"] {
+  background-image: none !important;
+  background-color: var(--tw-gradient-from, transparent) !important;
 }
+[class*="bg-gradient-"][class*="to-transparent"],
+[class*="bg-linear-"][class*="to-transparent"],
+.absolute.inset-0[class*="bg-gradient-"],
+.absolute.inset-0[class*="bg-linear-"] {
+  background-color: color-mix(in srgb, var(--tw-gradient-from, transparent) 45%, transparent) !important;
+}
+[class*="bg-gradient-"].bg-clip-text,
+[class*="bg-linear-"].bg-clip-text {
+  background-color: transparent !important;
+  color: var(--gold-dim) !important;
+  -webkit-text-fill-color: var(--gold-dim) !important;
+}
+[class*="radial-gradient"] { display: none !important; }
+[class*="linear-gradient"],
+[style*="gradient"] { background-image: none !important; }
+[style*="mask-image"], [style*="mask"] { mask-image: none !important; -webkit-mask-image: none !important; }
 
 /* ============================================================
    UNIFIED CONTENT WIDTH — equal left/right margins everywhere
@@ -473,3 +545,16 @@ img, video, svg {
   }
 }
 
+
+/* ============================================================
+   SECTION BANDS — sport pages. Each direct <section> is a band
+   with equal vertical padding; every other band gets a full-bleed
+   alternate background (box-shadow + clip-path bleeds it past the
+   page gutter without changing the content width).
+   ============================================================ */
+.bands > section { padding-block: 48px; }
+.bands > section:nth-child(even) {
+  background: var(--bg2);
+  box-shadow: 0 0 0 100vmax var(--bg2);
+  clip-path: inset(0 -100vmax);
+}

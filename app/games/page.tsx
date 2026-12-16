@@ -61,7 +61,7 @@ export default function GamesPage() {
       <ScrollReveal />
 
       {/* Hero */}
-      <section className={clsx('pt-[100px]', 'pb-[40px]', 'px-[5%]', 'bg-bg', 'relative', 'overflow-hidden')}>
+      <section className={clsx('pt-[calc(var(--navbar-offset)+1.5rem)]', 'pb-8', 'px-[5%]', 'bg-bg', 'relative', 'overflow-hidden')}>
         <div className={clsx('absolute', 'top-1/2', 'left-1/2', '-translate-x-1/2', '-translate-y-1/2', 'w-[800px]', 'h-[600px]', 'bg-[radial-gradient(ellipse,rgba(0,120,229,0.06)_0%,transparent_70%)]', 'pointer-events-none')} />
 
         <div className={clsx('max-w-[900px]', 'mx-auto', 'text-left', 'sm:text-center', 'relative', 'z-10', 'reveal')}>
@@ -77,7 +77,7 @@ export default function GamesPage() {
       </section>
 
       {/* Games Grid */}
-      <section className={clsx('py-[40px]', 'px-[5%]', 'bg-bg2')}>
+      <section className={clsx('py-8', 'px-[5%]', 'bg-bg2')}>
         <div className={clsx('max-w-[1200px]', 'mx-auto')}>
           <div className={clsx('grid', 'grid-cols-1', 'sm:grid-cols-2', 'lg:grid-cols-3', 'gap-6')}>
             {games.map((game) => (

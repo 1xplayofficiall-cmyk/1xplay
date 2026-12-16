@@ -1,25 +1,27 @@
 "use client";
 
 import clsx from "clsx";
+import { GiCricketBat } from "react-icons/gi";
+import { FaDice, FaMobileAlt, FaHeadset } from "react-icons/fa";
 
 const reviewCategories = [
   {
-    icon: "🏏",
+    Icon: GiCricketBat,
     title: "Smooth and Fast Betting Platform",
     desc: "Many cricket users appreciate how quickly they can access live betting markets and place bets during IPL and international matches. The fast interface and responsive system help create a better sports betting experience.",
   },
   {
-    icon: "🎰",
+    Icon: FaDice,
     title: "High Quality Casino Games",
     desc: "Casino players enjoy the wide collection of live casino games slot games and table games available on the platform. Smooth gameplay and mobile optimization help improve the overall gaming experience.",
   },
   {
-    icon: "📱",
+    Icon: FaMobileAlt,
     title: "Easy to Use App and Website",
     desc: "Users often mention the clean interface and simple navigation of the 1xPlay App and website. Beginners can easily explore casino games cricket ID services and sports betting options without confusion.",
   },
   {
-    icon: "🎧",
+    Icon: FaHeadset,
     title: "Reliable Support Experience",
     desc: "Players also value the professional support system provided by 1xPlay. Fast response times and user focused assistance help improve trust and long term user satisfaction.",
   },
@@ -27,12 +29,12 @@ const reviewCategories = [
 
 export default function PlayerExperience() {
   return (
-    <section className={clsx('py-[50px]', 'px-[5%]', 'bg-bg3', 'relative', 'overflow-hidden')}>
+    <section className={clsx('py-10', 'px-[5%]', 'bg-bg3', 'relative', 'overflow-hidden')}>
       <div className={clsx('absolute', 'bottom-[-10%]', 'right-[-5%]', 'w-[500px]', 'h-[500px]', 'bg-[radial-gradient(circle,rgba(0,120,229,0.04)_0%,transparent_70%)]', 'pointer-events-none')} />
 
       <div className={clsx('max-w-[1200px]', 'mx-auto')}>
         {/* Header */}
-        <div className={clsx('text-left', 'sm:text-center', 'mb-14', 'reveal')}>
+        <div className={clsx('text-left', 'sm:text-center', 'mb-8', 'reveal')}>
           <div className={clsx('section-tag', 'justify-center')}>Player Reviews</div>
           <h2 className="section-title">
             Player Reviews and<br /><span className="text-gold">Gaming Experience</span>
@@ -44,20 +46,11 @@ export default function PlayerExperience() {
           {reviewCategories.map((review) => (
             <div
               key={review.title}
-              className={clsx(
-                'bg-card/60', 'backdrop-blur-sm', 'border', 'border-border', 'rounded-2xl',
-                'p-8', 'hover:border-[rgba(0,120,229,0.2)]', 'transition-all',
-                'group', 'reveal'
-              )}
+              className={clsx('ui-card', 'group', 'reveal', 'p-8')}
             >
               <div className={clsx('flex', 'items-start', 'gap-4')}>
-                <div className={clsx(
-                  'w-12', 'h-12', 'rounded-xl', 'shrink-0',
-                  'bg-[rgba(0,120,229,0.1)]', 'border', 'border-[rgba(0,120,229,0.2)]',
-                  'flex', 'items-center', 'justify-center', 'text-[22px]',
-                  'group-hover:scale-110', 'transition-transform'
-                )}>
-                  {review.icon}
+                <div className={clsx('ui-icon-tile', 'w-12', 'h-12')}>
+                  <review.Icon className="h-5 w-5" aria-hidden />
                 </div>
                 <div>
                   <h4 className={clsx('font-[var(--font-syne)]', 'font-bold', 'text-white', 'text-[16px]', 'mb-2.5')}>{review.title}</h4>

@@ -108,14 +108,14 @@ export default function Games() {
       : gamesList.filter((game) => game.category === selectedCategory);
 
   return (
-    <section id="games-section" className="relative py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full scroll-mt-24">
+    <section id="games-section" className="relative py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full scroll-mt-24">
       {/* Decorative Glows */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 -z-10 h-[500px] w-[500px] rounded-full bg-accent-indigo/5 blur-[120px]" />
 
       {/* Header */}
-      <div className="text-center space-y-4 mb-12">
+      <div className="text-center space-y-4 mb-8">
         <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
-          Explore Ecosystem <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent-cyan to-accent-indigo">Games</span>
+          Explore Ecosystem <span className="text-[#01A3F6]">Games</span>
         </h2>
         <p className="max-w-2xl mx-auto text-sm sm:text-base text-white/60">
           Discover lightning-fast web games engineered with transparent mathematics and premium animations.

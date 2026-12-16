@@ -113,7 +113,7 @@ export default function BadmintonPage() {
       </div>
 
       {/* ── Hero ── */}
-      <SportHero src="/badminton.png" alt="Badminton Betting at 1xPlay" desktopPosition="object-right">
+      <SportHero src="/badminton-player.webp" alt="Badminton player jumping for a smash at 1xPlay" cutout>
         <motion.div
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
@@ -160,7 +160,7 @@ export default function BadmintonPage() {
       </SportHero>
 
       {/* ── Editorial flow ── */}
-      <div className="relative z-10 px-[5%] py-[70px] md:py-[100px] space-y-[72px] md:space-y-[110px]">
+      <div className="bands relative z-10 px-[5%]">
         {/* 01 — Introduction */}
         <EditorialBlock num="01" eyebrow="Overview" title="Introduction to Badminton Betting">
           <div className="max-w-3xl space-y-4">
@@ -429,14 +429,14 @@ export default function BadmintonPage() {
       <BadmintonFaq />
 
       {/* ── Final CTA ── */}
-      <section id="join-experience" className="relative z-10 px-[5%] pb-28 scroll-mt-24">
-        <div className="mx-auto max-w-[1180px] relative overflow-hidden rounded-[28px] border border-[#01A3F6]/25 bg-gradient-to-br from-[#070C13] via-[#05080B] to-[#070C13] p-10 md:p-16 text-left sm:text-center">
+      <section id="join-experience" className="relative z-10 px-[5%] pb-12 scroll-mt-24">
+        <div className="mx-auto max-w-[1180px] relative overflow-hidden rounded-[28px] border border-[#01A3F6]/25 bg-gradient-to-br from-[#070C13] via-[#05080B] to-[#070C13] p-10 md:p-10 text-left sm:text-center">
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-[radial-gradient(ellipse,rgba(1,163,246,0.08)_0%,transparent_70%)] pointer-events-none" />
           <div className="relative z-10 max-w-[800px] mx-auto">
             <span className="section-tag mb-5">Get Started</span>
             <h2 className="section-title">
               Explore Badminton Betting at{" "}
-              <span className="bg-gradient-to-r from-[#0078E5] via-[#01A3F6] to-[#7fd5ff] bg-clip-text text-transparent">
+              <span className="text-[#01A3F6]">
                 1xPlay
               </span>
             </h2>
@@ -445,7 +445,7 @@ export default function BadmintonPage() {
                 From world-class singles action to high-paced doubles events, 1Xplay presents pre-match and in-play
                 badminton options across major BWF tournaments through a clean, easy-to-navigate platform.
               </p>
-              <p className="text-white font-normal bg-[#01A3F6]/[0.07] border-l-2 border-[#01A3F6] p-4 rounded-r-lg">
+              <p className="text-white font-normal bg-[#01A3F6]/[0.07] border border-[#01A3F6]/30 p-4 rounded-lg">
                 Remember that no outcome is ever guaranteed. Analyze the matchup, bet within limits you set for yourself,
                 and keep badminton betting an enjoyable form of entertainment.
               </p>
@@ -505,7 +505,7 @@ function FeatureRow({
 
 function Callout({ children }: { children: React.ReactNode }) {
   return (
-    <p className="text-white font-normal bg-[#01A3F6]/[0.07] border-l-2 border-[#01A3F6] p-4 rounded-r-lg">
+    <p className="text-white font-normal bg-[#01A3F6]/[0.07] border border-[#01A3F6]/30 p-4 rounded-lg">
       {children}
     </p>
   );

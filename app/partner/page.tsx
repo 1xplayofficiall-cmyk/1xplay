@@ -139,7 +139,7 @@ export default function PartnerPage() {
       </div>
 
       {/* HERO SECTION */}
-      <section className="relative z-10 px-[5%] pt-[130px] pb-16">
+      <section className="relative z-10 px-[5%] pt-[calc(var(--navbar-offset)+1.5rem)] pb-10">
         <div className="mx-auto max-w-5xl text-left sm:text-center">
           <motion.div
             initial={{ opacity: 0, y: 15 }}
@@ -185,9 +185,9 @@ export default function PartnerPage() {
       </section>
 
       {/* WHY JOIN */}
-      <section className="relative z-10 px-[5%] py-16 border-t border-border bg-bg2">
+      <section className="relative z-10 px-[5%] py-10 border-t border-border bg-bg2">
         <div className="mx-auto max-w-6xl">
-          <div className="text-left sm:text-center mb-12">
+          <div className="text-left sm:text-center mb-8">
             <span className="section-tag justify-center">Benefits</span>
             <h2 className="section-title">
               Why Join the Partner Program
@@ -219,9 +219,9 @@ export default function PartnerPage() {
       </section>
 
       {/* CATEGORIES */}
-      <section className="relative z-10 px-[5%] py-16 bg-bg">
+      <section className="relative z-10 px-[5%] py-10 bg-bg">
         <div className="mx-auto max-w-5xl">
-          <div className="text-left sm:text-center mb-12">
+          <div className="text-left sm:text-center mb-8">
             <span className="section-tag justify-center">Products</span>
             <h2 className="section-title">
               Promote Popular Gaming Categories
@@ -261,9 +261,9 @@ export default function PartnerPage() {
       </section>
 
       {/* HOW TO START */}
-      <section className="relative z-10 px-[5%] py-16 border-t border-border bg-bg2">
+      <section className="relative z-10 px-[5%] py-10 border-t border-border bg-bg2">
         <div className="mx-auto max-w-5xl">
-          <div className="text-left sm:text-center mb-12">
+          <div className="text-left sm:text-center mb-8">
             <span className="section-tag justify-center">Process</span>
             <h2 className="section-title">
               Simple Process to Start
@@ -303,9 +303,9 @@ export default function PartnerPage() {
       </section>
 
       {/* WHY EASY TO PROMOTE */}
-      <section className="relative z-10 px-[5%] py-16 bg-bg">
+      <section className="relative z-10 px-[5%] py-10 bg-bg">
         <div className="mx-auto max-w-5xl">
-          <div className="grid gap-12 grid-cols-1 lg:grid-cols-12 items-center">
+          <div className="grid gap-8 grid-cols-1 lg:grid-cols-12 items-center">
             
             {/* Left: Content */}
             <div className="lg:col-span-6 reveal">
@@ -359,7 +359,7 @@ export default function PartnerPage() {
       </section>
 
       {/* SUPPORT & STABILITY */}
-      <section className="relative z-10 px-[5%] py-16 border-t border-border bg-bg2">
+      <section className="relative z-10 px-[5%] py-10 border-t border-border bg-bg2">
         <div className="mx-auto max-w-5xl">
           <div className="rounded-2xl border border-[#0078E5]/20 bg-[#0078E5]/5 p-8 reveal">
             <h3 className="font-[var(--font-bebas)] text-[28px] text-white tracking-wider mb-4">
@@ -388,7 +388,7 @@ export default function PartnerPage() {
       </section>
 
       {/* FINAL CTA */}
-      <section className="relative z-10 px-[5%] py-20 text-center bg-bg">
+      <section className="relative z-10 px-[5%] py-12 text-center bg-bg">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-[radial-gradient(ellipse,rgba(0,120,229,0.06)_0%,transparent_70%)] pointer-events-none" />
 
         <div className="relative z-10 max-w-[700px] mx-auto reveal">

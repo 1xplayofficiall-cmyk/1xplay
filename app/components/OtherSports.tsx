@@ -16,9 +16,9 @@ export default function OtherSports() {
   const [activeChip, setActiveChip] = useState("All");
 
   return (
-    <section id="sports" className="py-20 px-[5%] bg-bg2">
+    <section id="sports" className="py-12 px-[5%] bg-bg2">
       {/* Header */}
-      <div className="flex flex-col items-start gap-6 mb-[60px] sm:flex-row sm:items-end sm:justify-between flex-wrap reveal">
+      <div className="flex flex-col items-start gap-6 mb-8 sm:flex-row sm:items-end sm:justify-between flex-wrap reveal">
         <div>
           <div className="section-tag">Sports Betting</div>
           <h2 className="section-title">Bet on <span className="text-gold">Every Sport</span></h2>
@@ -27,7 +27,7 @@ export default function OtherSports() {
       </div>
 
       {/* Chips */}
-      <div className="flex gap-2.5 flex-wrap mb-12 reveal">
+      <div className="flex gap-2.5 flex-wrap mb-8 reveal">
         {chips.map((chip) => (
           <button
             key={chip}

@@ -88,7 +88,7 @@ const comparisonRows = [
 
 export default function WhyBetter() {
   return (
-    <section className={clsx("py-[50px]", "px-[5%]", "bg-bg2", "relative", "overflow-hidden")}>
+    <section className={clsx("py-10", "px-[5%]", "bg-bg2", "relative", "overflow-hidden")}>
       <div
         className={clsx(
           "absolute",
@@ -113,7 +113,7 @@ export default function WhyBetter() {
       />
 
       <div className={clsx("max-w-[1100px]", "mx-auto", "relative", "z-[1]")}>
-        <div className={clsx("text-left", "sm:text-center", "mb-12", "reveal")}>
+        <div className={clsx("text-left", "sm:text-center", "mb-8", "reveal")}>
           <div className={clsx("section-tag", "justify-center")}>Why Choose Us</div>
           <h2 className="section-title">
             Why Choose <span className="text-gold">1xPlay</span>?
@@ -139,9 +139,7 @@ export default function WhyBetter() {
             "rounded-2xl",
             "border",
             "border-white/[0.08]",
-            "bg-gradient-to-b",
-            "from-white/[0.06]",
-            "to-white/[0.02]",
+            "bg-white/[0.03]",
             "shadow-[0_24px_64px_rgba(0,0,0,0.35),inset_0_1px_0_rgba(255,255,255,0.08)]",
             "overflow-hidden"
           )}
@@ -165,9 +163,7 @@ export default function WhyBetter() {
                     "py-3",
                     "border-b",
                     "border-[rgba(0,120,229,0.2)]",
-                    "bg-gradient-to-br",
-                    "from-[rgba(0,120,229,0.18)]",
-                    "to-[rgba(1,163,246,0.08)]"
+                    "bg-[rgba(0,120,229,0.12)]"
                   )}
                 >
                   <span
@@ -283,9 +279,7 @@ export default function WhyBetter() {
                       "w-[28%]",
                       "border-r",
                       "border-[rgba(0,120,229,0.25)]",
-                      "bg-gradient-to-br",
-                      "from-[rgba(0,120,229,0.22)]",
-                      "to-[rgba(1,163,246,0.12)]"
+                      "bg-[rgba(0,120,229,0.15)]"
                     )}
                   >
                     <span

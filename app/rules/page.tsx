@@ -215,7 +215,7 @@ export default function SportsRulesPage() {
               <div className="absolute top-1/4 right-[15%] w-48 h-48 bg-[#01A3F6]/20 rounded-full blur-[80px] pointer-events-none animate-pulse" />
 
               {/* Hero content */}
-              <div className="relative z-10 w-full p-7 md:p-10 lg:p-12">
+              <div className="relative z-10 w-full p-7 md:p-10 lg:p-8">
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-end">
                   {/* Left: copy */}
                   <div className="lg:col-span-7">
@@ -240,7 +240,7 @@ export default function SportsRulesPage() {
                       SPORTS
                       <br />
                       BETTING{" "}
-                      <span className="bg-gradient-to-r from-[#0078E5] via-[#01A3F6] to-[#5ecfff] bg-clip-text text-transparent">
+                      <span className="text-[#01A3F6]">
                         RULES
                       </span>
                     </motion.h1>
@@ -384,7 +384,7 @@ export default function SportsRulesPage() {
         </div>
 
         {/* Main content */}
-        <section className="relative z-10 pb-28 px-[5%]">
+        <section className="relative z-10 pb-12 px-[5%]">
           <div className="max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             {/* Sidebar */}
             <aside className="hidden lg:block lg:col-span-4 sticky top-[100px] max-h-[calc(100vh-120px)]">
@@ -444,7 +444,7 @@ export default function SportsRulesPage() {
             {/* Content */}
             <div className="lg:col-span-8 flex flex-col gap-8">
               {visibleSections.length === 0 ? (
-                <div className="rounded-2xl border border-white/[0.06] bg-[#0a1220]/40 p-16 text-center">
+                <div className="rounded-2xl border border-white/[0.06] bg-[#0a1220]/40 p-10 text-center">
                   <Search className="w-10 h-10 text-muted mx-auto mb-4 opacity-40" />
                   <h3 className="text-white font-[var(--font-syne)] font-bold text-lg mb-2">No rules found</h3>
                   <p className="text-muted text-sm">Try a different search term or clear the filter.</p>

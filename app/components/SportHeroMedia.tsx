@@ -5,49 +5,40 @@ type SportHeroProps = {
   src: string;
   alt: string;
   children: ReactNode;
-  /** Tailwind object-position for desktop background */
+  /** Tailwind object-position for the desktop background */
   desktopPosition?: string;
+  /** Transparent cut-out image (3:2): copy left, image right, on all screen sizes. */
+  cutout?: boolean;
 };
 
-const pageX = "px-[5%]";
+const shell =
+  "relative z-10 overflow-hidden w-screen max-w-[100vw] ml-[calc(50%-50vw)] border-b border-border bg-bg2 pt-[var(--navbar-offset)]";
 
-/** Desktop: background image + text overlay. Mobile: text only (no hero image). */
-export function SportHero({
-  src,
-  alt,
-  children,
-  desktopPosition = "object-right",
-}: SportHeroProps) {
-  return (
-    <section
-      className="relative z-10 overflow-hidden w-screen max-w-[100vw] ml-[calc(50%-50vw)] bg-[#05080B] pt-[calc(var(--navbar-offset)+2rem)] pb-8 md:pb-14 md:min-h-[520px] lg:min-h-[560px]"
-    >
-      {/* Desktop background only */}
-      <div
-        className={`absolute top-[var(--navbar-offset)] bottom-0 left-0 right-0 pointer-events-none hidden md:block ${pageX}`}
-        aria-hidden
-      >
-        <div className="relative h-full w-full overflow-hidden bg-[#05080B]">
-          <Image
-            src={src}
-            alt={alt}
-            fill
-            sizes="90vw"
-            className={`object-contain ${desktopPosition}`}
-            priority
-          />
-          <div
-            className="absolute inset-0 bg-gradient-to-r from-[#05080B] from-0% via-[#05080B]/92 via-[45%] to-transparent to-[62%]"
-          />
-          <div
-            className="absolute inset-0 bg-gradient-to-t from-[#05080B] via-transparent to-[#05080B]/25"
-          />
+/** Banner mode (default): full-bleed image (cover, no dead space) with copy on its dark left side;
+ *  mobile shows copy only. Cutout mode: split layout like the cricket hero. */
+export function SportHero({ src, alt, children, desktopPosition = "object-right", cutout = false }: SportHeroProps) {
+  if (cutout) {
+    return (
+      <section className={`${shell} px-[5%]`}>
+        <div className="mx-auto grid max-w-[1180px] grid-cols-1 items-end gap-4 lg:grid-cols-2">
+          <div className="sport-hero-copy pt-8 lg:self-center lg:py-10">{children}</div>
+          <div className="relative aspect-[3/2] w-full">
+            <Image src={src} alt={alt} fill priority sizes="(max-width:1024px) 100vw, 50vw" className="object-contain object-bottom" />
+          </div>
         </div>
+      </section>
+    );
+  }
+
+  return (
+    <section className={shell}>
+      <div className="absolute inset-x-0 bottom-0 top-[var(--navbar-offset)] hidden md:block" aria-hidden>
+        <Image src={src} alt={alt} fill sizes="100vw" priority className={`object-cover ${desktopPosition}`} />
       </div>
 
-      <div className={`relative z-10 ${pageX} md:min-h-[480px] flex items-center`}>
-        <div className="w-full md:w-1/2 sport-hero-copy flex flex-col justify-center py-2 md:py-10 md:pr-6">
-          {children}
+      <div className="relative z-10 px-[5%]">
+        <div className="mx-auto flex max-w-[1180px] items-center md:min-h-[480px] lg:min-h-[560px]">
+          <div className="sport-hero-copy w-full py-8 md:w-1/2 md:py-10 md:pr-6">{children}</div>
         </div>
       </div>
     </section>

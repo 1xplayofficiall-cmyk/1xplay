@@ -120,7 +120,7 @@ export default function HorseRacing() {
       </div>
 
       {/* ── Hero ── */}
-      <SportHero src="/horse.png" alt="Horse Racing Betting at 1xPlay" desktopPosition="object-right">
+      <SportHero src="/horse-racing-hero.webp" alt="Horse Racing Betting at 1xPlay" cutout>
         <motion.div
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
@@ -168,7 +168,7 @@ export default function HorseRacing() {
       </SportHero>
 
       {/* ── Editorial flow ── */}
-      <div className="relative z-10 px-[5%] py-[70px] md:py-[100px] space-y-[72px] md:space-y-[110px]">
+      <div className="bands relative z-10 px-[5%]">
         {/* 01 — Intro */}
         <EditorialBlock num="01" eyebrow="Overview" title="Horse Racing Betting Online at 1Xplay">
           <div className="max-w-3xl space-y-4">
@@ -378,14 +378,14 @@ export default function HorseRacing() {
       <HorseRacingFaq />
 
       {/* ── Final CTA ── */}
-      <section className="relative z-10 px-[5%] pb-28">
-        <div className="mx-auto max-w-[1180px] relative overflow-hidden rounded-[28px] border border-[#01A3F6]/25 bg-gradient-to-br from-[#070C13] via-[#05080B] to-[#070C13] p-10 md:p-16 text-left sm:text-center">
+      <section className="relative z-10 px-[5%] pb-12">
+        <div className="mx-auto max-w-[1180px] relative overflow-hidden rounded-[28px] border border-[#01A3F6]/25 bg-gradient-to-br from-[#070C13] via-[#05080B] to-[#070C13] p-10 md:p-10 text-left sm:text-center">
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-[radial-gradient(ellipse,rgba(1,163,246,0.08)_0%,transparent_70%)] pointer-events-none" />
           <div className="relative z-10 max-w-[800px] mx-auto">
             <span className="section-tag justify-center mb-5">Enjoy Horse Racing</span>
             <h2 className="section-title">
               Join the Horse Racing Betting Experience at{" "}
-              <span className="bg-gradient-to-r from-[#0078E5] via-[#01A3F6] to-[#7fd5ff] bg-clip-text text-transparent">
+              <span className="text-[#01A3F6]">
                 1xPlay
               </span>
             </h2>

@@ -6,13 +6,13 @@ import Link from "next/link";
 
 export default function JoinFuture() {
   return (
-    <section className={clsx('py-[60px]', 'px-[5%]', 'bg-bg', 'relative', 'overflow-hidden')}>
+    <section className={clsx('py-10', 'px-[5%]', 'bg-bg', 'relative', 'overflow-hidden')}>
       {/* Decorative Glows */}
       <div className={clsx('absolute', 'top-1/2', 'left-1/2', '-translate-x-1/2', '-translate-y-1/2', 'w-[900px]', 'h-[500px]', 'bg-[radial-gradient(ellipse,rgba(0,120,229,0.06)_0%,transparent_70%)]', 'pointer-events-none')} />
 
       <div className={clsx('max-w-[1000px]', 'mx-auto', 'relative', 'z-10')}>
         {/* Growing Section */}
-        <div className={clsx('text-left', 'sm:text-center', 'mb-16', 'reveal')}>
+        <div className={clsx('text-left', 'sm:text-center', 'mb-8', 'reveal')}>
           <div className={clsx('section-tag', 'justify-center')}>Our Growth</div>
           <h2 className="section-title">
             Growing as One of the<br />Best Online <span className="text-gold">Casinos in India</span>
@@ -29,7 +29,7 @@ export default function JoinFuture() {
         </div>
 
         {/* Divider */}
-        <div className={clsx('w-24', 'h-[2px]', 'bg-[rgba(0,120,229,0.3)]', 'mx-auto', 'mb-16', 'reveal')} />
+        <div className={clsx('w-24', 'h-[2px]', 'bg-[rgba(0,120,229,0.3)]', 'mx-auto', 'mb-8', 'reveal')} />
 
         {/* Join CTA Section */}
         <div className={clsx('text-left', 'sm:text-center', 'reveal')}>

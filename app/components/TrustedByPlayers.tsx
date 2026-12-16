@@ -1,6 +1,7 @@
 "use client";
 
 import clsx from "clsx";
+import { FaCheck } from "react-icons/fa";
 
 const playerLikes = [
   "Fast and smooth gaming performance",
@@ -15,11 +16,11 @@ const playerLikes = [
 
 export default function TrustedByPlayers() {
   return (
-    <section className={clsx('py-[50px]', 'px-[5%]', 'bg-bg2', 'relative', 'overflow-hidden')}>
+    <section className={clsx('py-10', 'px-[5%]', 'bg-bg2', 'relative', 'overflow-hidden')}>
       <div className={clsx('absolute', 'top-0', 'left-[-10%]', 'w-[400px]', 'h-[400px]', 'bg-[radial-gradient(circle,rgba(0,120,229,0.05)_0%,transparent_70%)]', 'pointer-events-none')} />
 
       <div className={clsx('max-w-[1200px]', 'mx-auto')}>
-        <div className={clsx('grid', 'grid-cols-1', 'lg:grid-cols-2', 'gap-16', 'items-start')}>
+        <div className={clsx('grid', 'grid-cols-1', 'lg:grid-cols-2', 'gap-10', 'items-start')}>
           {/* Left: Trusted Content */}
           <div className="reveal">
             <div className="section-tag">Trusted Platform</div>
@@ -47,16 +48,14 @@ export default function TrustedByPlayers() {
                 <div
                   key={item}
                   className={clsx(
-                    'flex', 'items-center', 'gap-3', 'p-4',
-                    'bg-card', 'border', 'border-border', 'rounded-xl',
-                    'hover:border-[rgba(0,120,229,0.25)]', 'transition-all', 'group'
+                    'ui-card', 'group', 'flex', 'items-center', 'gap-3', 'p-4'
                   )}
                 >
                   <div className={clsx(
                     'w-6', 'h-6', 'rounded-full', 'shrink-0',
                     'bg-[rgba(0,120,229,0.15)]', 'flex', 'items-center', 'justify-center'
                   )}>
-                    <span className={clsx('text-[#0078E5]', 'text-[12px]', 'font-bold')}>✓</span>
+                    <FaCheck className="h-[11px] w-[11px] text-[#0078E5]" aria-hidden />
                   </div>
                   <span className={clsx('text-[14px]', 'text-white', 'font-medium')}>{item}</span>
                 </div>

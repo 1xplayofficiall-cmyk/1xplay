@@ -2,7 +2,8 @@
 
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ChevronLeft, ChevronRight, Info, AlertTriangle, CheckCircle2, X, Settings, Play } from "lucide-react";
+import { ChevronLeft, ChevronRight, Info, AlertTriangle, CheckCircle2, X, Settings, Play, Tv } from "lucide-react";
+import { GiCricketBat } from "react-icons/gi";
 import clsx from "clsx";
 import { MOCK_MATCHES } from "../data/mockMatches";
 import { MOCK_VIDEOS } from "../data/mockVideos";
@@ -358,7 +359,7 @@ export default function LiveCricketWidget() {
                 : "text-gray-400 hover:text-white"
             )}
           >
-            <span>🏏</span> Match Center
+            <GiCricketBat className="h-3.5 w-3.5" aria-hidden /> Match Center
           </button>
           <button
             onClick={() => setActiveTab("videos")}
@@ -369,7 +370,7 @@ export default function LiveCricketWidget() {
                 : "text-gray-400 hover:text-white"
             )}
           >
-            <span>📺</span> Highlights
+            <Tv className="h-3.5 w-3.5" aria-hidden /> Highlights
           </button>
         </div>
 
@@ -736,7 +737,7 @@ export default function LiveCricketWidget() {
                   retryMatches();
                   setShowSettings(false);
                 }}
-                className="flex-1 py-2 bg-gradient-to-r from-blue-600 to-cyan-500 text-white font-bold rounded-lg text-[12px] cursor-pointer hover:shadow-[0_0_15px_rgba(6,182,212,0.4)] transition-all text-center"
+                className="flex-1 py-2 bg-[#0078E5] hover:bg-[#0088FF] text-white font-bold rounded-lg text-[12px] cursor-pointer transition-all text-center"
               >
                 Refresh & Connect
               </button>

@@ -20,6 +20,8 @@ import JoinFuture from "./components/JoinFuture";
 import HomepageFaq from "./components/HomepageFaq";
 import PageJsonLd from "./components/PageJsonLd";
 import HeroCards from "./components/HeroCards";
+import Overview from "./components/Overview";
+import LegalNotice from "./components/LegalNotice";
 
 export default function Home() {
   return (
@@ -28,6 +30,7 @@ export default function Home() {
       <ScrollReveal />
       <Hero />
       <HeroCards/>
+      <Overview />
       <Marquee />
       <CasinoGames />
       <About />
@@ -45,6 +48,7 @@ export default function Home() {
       <PlayerExperience />
       <JoinCTA />
       <HomepageFaq />
+      <LegalNotice />
       <JoinFuture />
     </>
   );

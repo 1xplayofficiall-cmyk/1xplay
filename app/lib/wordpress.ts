@@ -328,3 +328,30 @@ export async function getAllSlugs(): Promise<string[]> {
     return FALLBACK_POSTS.map((p) => p.slug);
   }
 }
+
+/** Every published post's slug + last-modified date, for the sitemap. Pages through
+ *  the REST API 100 at a time. Returns [] on failure or when WordPress isn't configured
+ *  (fallback demo posts are never listed in the sitemap). */
+export async function getSitemapPosts(): Promise<{ slug: string; modified: Date }[]> {
+  const base = getBaseUrl();
+  if (!base) return [];
+
+  const out: { slug: string; modified: Date }[] = [];
+  try {
+    for (let page = 1, total = 1; page <= total; page++) {
+      const res = await fetch(
+        `${base}/wp-json/wp/v2/posts?per_page=100&page=${page}&_fields=slug,modified_gmt`,
+        { next: { revalidate: REVALIDATE_SECONDS } }
+      );
+      if (!res.ok) throw new Error(`WordPress sitemap request returned ${res.status}`);
+      total = Number(res.headers.get("X-WP-TotalPages")) || 1;
+      const data: { slug: string; modified_gmt: string }[] = await res.json();
+      for (const p of data) {
+        if (p.slug) out.push({ slug: p.slug, modified: new Date(`${p.modified_gmt}Z`) });
+      }
+    }
+  } catch (error) {
+    console.error("Failed to fetch WordPress posts for sitemap:", error);
+  }
+  return out;
+}

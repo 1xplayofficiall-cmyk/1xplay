@@ -103,7 +103,7 @@ export default function About() {
         <div className={clsx('grid', 'grid-cols-1', 'lg:grid-cols-12', 'gap-8', 'items-center')}>
           
           {/* Left Side: Brand Visual & Stats */}
-          <div ref={leftRef} className={clsx('lg:col-span-5', 'space-y-8')}>
+          <div ref={leftRef} className={clsx('heading-left', 'lg:col-span-5', 'space-y-8')}>
             <div>
               <div className="section-tag"> About</div>
               <h2 className={clsx('section-title', 'flex','items-center','gap-2.5')} >

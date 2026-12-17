@@ -223,7 +223,7 @@ export default function CasinoGames() {
       </div>
 
       {/* Header */}
-      <div className={clsx('flex', 'justify-between', 'items-end', 'mb-8', 'gap-6', 'flex-wrap', 'reveal-header')}>
+      <div className={clsx('heading-left', 'flex', 'justify-between', 'items-end', 'mb-8', 'gap-6', 'flex-wrap', 'reveal-header')}>
         <div>
           <div className="section-tag">Casino Games</div>
           <h2 className="section-title">Best Casino Games Online <span className="text-gold">For</span><br />Indian Players</h2>

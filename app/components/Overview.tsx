@@ -54,7 +54,7 @@ export default function Overview() {
       <div className={clsx("max-w-[1200px]", "mx-auto", "relative", "z-10")}>
         <div className={clsx("grid", "grid-cols-1", "lg:grid-cols-12", "gap-8", "items-start")}>
           {/* Left: intro */}
-          <div className={clsx("lg:col-span-5", "reveal")}>
+          <div className={clsx("heading-left", "lg:col-span-5", "reveal")}>
             <div className="section-tag">Overview</div>
             <h2 className="section-title">
               Everything You Need to Know About <span className="text-gold">1xPlay</span>

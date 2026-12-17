@@ -449,6 +449,15 @@ body {
 .section-title ~ div > p { text-align: center; }
 .section-title ~ div[class*="max-w"] { margin-inline: auto; }
 
+/* Opt-in left alignment for section headers that sit in a side/split
+   column, where the site-wide centred heading would look off. Add
+   `heading-left` to the header wrapper. */
+.heading-left .section-tag { justify-content: flex-start; }
+.heading-left .section-title,
+.heading-left .section-desc,
+.heading-left .section-title ~ p,
+.heading-left .section-title ~ div > p { text-align: left; margin-inline: 0; }
+
 /* ============================================================
    FLAT DESIGN — no gradients anywhere.
    Gradient fills become the solid start colour; fades to

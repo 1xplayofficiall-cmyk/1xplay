@@ -49,7 +49,7 @@ export default function LegalNotice() {
         </div>
 
         {/* Legal & Responsible Use */}
-        <div className={clsx("reveal", "bg-white/[0.025]", "border", "border-border", "rounded-2xl", "p-6", "md:p-10")}>
+        {/* <div className={clsx("reveal", "bg-white/[0.025]", "border", "border-border", "rounded-2xl", "p-6", "md:p-10")}>
           <div className="section-tag">Legal &amp; Responsible Use</div>
           <h2 className="section-title">Play Responsibly</h2>
           <div className={clsx("mt-4", "space-y-4", "max-w-[760px]")}>
@@ -58,7 +58,7 @@ export default function LegalNotice() {
             </p>
             <p className={clsx("text-[14px]", "text-white/85", "font-medium")}>Before participating, verify:</p>
           </div>
-          <div className={clsx("mt-4", "grid", "grid-cols-1", "sm:grid-cols-2", "gap-x-8", "gap-y-2.5")}>
+          <div className={clsx("mt-4", "grid", "grid-cols-1", "sm:grid-cols-2", "gap-x-8", "gap-y-2.5", "max-w-[760px]", "mx-auto")}>
             {verify.map((item) => (
               <div key={item} className={clsx("flex", "items-center", "gap-2.5", "text-[13.5px]", "text-muted", "font-light")}>
                 <span className={clsx("w-1.5", "h-1.5", "rounded-full", "bg-gold", "shrink-0")} />
@@ -69,7 +69,7 @@ export default function LegalNotice() {
           <p className={clsx("mt-6", "text-[12px]", "text-muted", "font-light")}>
             18+ · Play responsibly. If gambling stops being fun, take a break and seek support.
           </p>
-        </div>
+        </div> */}
       </div>
     </section>
   );

@@ -11,11 +11,10 @@ import ContentProtection from "./components/ContentProtection";
 import { rootMetadata } from "./seo";
 
 const robotoSlab = Roboto_Slab({
-  variable: "--font-bebas",
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700", "800", "900"],
-});
-
+  weight: ["400", "700"],
+  variable: "--font-roboto-slab",
+}); 
 const dmSans = DM_Sans({
   variable: "--font-dm",
   subsets: ["latin"],

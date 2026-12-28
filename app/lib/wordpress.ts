@@ -330,28 +330,55 @@ export async function getAllSlugs(): Promise<string[]> {
 }
 
 /** Every published post's slug + last-modified date, for the sitemap. Pages through
- *  the REST API 100 at a time. Returns [] on failure or when WordPress isn't configured
- *  (fallback demo posts are never listed in the sitemap). */
+ *  the REST API 100 at a time. If the fetch fails or WordPress isn't configured, the
+ *  KNOWN_BLOG_SLUGS fallback list is still returned so blog URLs stay in the sitemap. */
+// Known published blog slugs. These are always included in the sitemap so the
+// blog URLs survive even when the WordPress API is unreachable at build/
+// revalidate time. Keep in sync with the live blog export (blog-sitemap.xml).
+const KNOWN_BLOG_SLUGS = [
+  "best-casino-games-online",
+  "casino-games-online",
+  "choose-cricket-id-services",
+  "live-badminton-betting",
+  "live-horse-racing-betting",
+  "live-soccer-betting-guide",
+  "live-soccer-betting-odds",
+  "online-casino-games-guide",
+  "online-casino-in-india",
+  "online-cricket-id-provider-for-secure-cricket-betting",
+  "ipl-cricket-betting-guide-everything-you-need-to-know",
+];
+
 export async function getSitemapPosts(): Promise<{ slug: string; modified: Date }[]> {
   const base = getBaseUrl();
-  if (!base) return [];
-
   const out: { slug: string; modified: Date }[] = [];
-  try {
-    for (let page = 1, total = 1; page <= total; page++) {
-      const res = await fetch(
-        `${base}/wp-json/wp/v2/posts?per_page=100&page=${page}&_fields=slug,modified_gmt`,
-        { next: { revalidate: REVALIDATE_SECONDS } }
-      );
-      if (!res.ok) throw new Error(`WordPress sitemap request returned ${res.status}`);
-      total = Number(res.headers.get("X-WP-TotalPages")) || 1;
-      const data: { slug: string; modified_gmt: string }[] = await res.json();
-      for (const p of data) {
-        if (p.slug) out.push({ slug: p.slug, modified: new Date(`${p.modified_gmt}Z`) });
+
+  if (base) {
+    try {
+      for (let page = 1, total = 1; page <= total; page++) {
+        const res = await fetch(
+          `${base}/wp-json/wp/v2/posts?per_page=100&page=${page}&_fields=slug,modified_gmt`,
+          { next: { revalidate: REVALIDATE_SECONDS } }
+        );
+        if (!res.ok) throw new Error(`WordPress sitemap request returned ${res.status}`);
+        total = Number(res.headers.get("X-WP-TotalPages")) || 1;
+        const data: { slug: string; modified_gmt: string }[] = await res.json();
+        for (const p of data) {
+          if (p.slug) out.push({ slug: p.slug, modified: new Date(`${p.modified_gmt}Z`) });
+        }
       }
+    } catch (error) {
+      console.error("Failed to fetch WordPress posts for sitemap:", error);
     }
-  } catch (error) {
-    console.error("Failed to fetch WordPress posts for sitemap:", error);
   }
+
+  // Ensure the known blog posts are always present, even if the fetch above
+  // returned nothing or missed one (deduped by slug; WordPress wins on dates).
+  const seen = new Set(out.map((p) => p.slug));
+  const fallbackModified = new Date();
+  for (const slug of KNOWN_BLOG_SLUGS) {
+    if (!seen.has(slug)) out.push({ slug, modified: fallbackModified });
+  }
+
   return out;
 }

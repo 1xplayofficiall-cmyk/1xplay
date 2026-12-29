@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Roboto_Slab, DM_Sans, Syne } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
@@ -10,21 +10,26 @@ import GoogleAnalytics from "./components/GoogleAnalytics";
 import ContentProtection from "./components/ContentProtection";
 import { rootMetadata } from "./seo";
 
-const robotoSlab = Roboto_Slab({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  variable: "--font-roboto-slab",
-}); 
-const dmSans = DM_Sans({
-  variable: "--font-dm",
-  subsets: ["latin"],
-  weight: ["300", "400", "500"],
+// Self-hosted (variable) fonts — no build-time fetch to Google.
+// Roboto Slab is exposed as --font-bebas: that's the variable globals.css @theme
+// and every page (font-[var(--font-bebas)]) actually consume.
+const robotoSlab = localFont({
+  src: "./fonts/RobotoSlab.woff2",
+  weight: "400 700",
+  variable: "--font-bebas",
+  display: "swap",
 });
-
-const syne = Syne({
+const dmSans = localFont({
+  src: "./fonts/DMSans.woff2",
+  weight: "300 500",
+  variable: "--font-dm",
+  display: "swap",
+});
+const syne = localFont({
+  src: "./fonts/Syne.woff2",
+  weight: "400 800",
   variable: "--font-syne",
-  subsets: ["latin"],
-  weight: ["400", "600", "700", "800"],
+  display: "swap",
 });
 
 export const metadata: Metadata = rootMetadata;
